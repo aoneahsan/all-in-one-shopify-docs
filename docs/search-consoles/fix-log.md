@@ -3,6 +3,16 @@
 Newest entry first. Format: `aoneahsan-cccs-search-issue-remediation` (references/templates.md). This folder is
 excluded from the published site (`docusaurus.config.ts` docs `exclude`).
 
+## More from Zaions: lines from this site's own angle · 2026-12-18
+
+Status: live-verified 2026-12-18 (gh-pages, below).
+
+| Box | What was wrong (evidence) | Root fix | Check | Live proof |
+|---|---|---|---|---|
+| projects-finalization-record#2 (B), ecosystem law: each host describes each product from its own angle | A cross-host audit of the "More from Zaions" lines (11 hosts, 263 lines) found 171 near-paraphrase pairs: five marketing sites summarised the same roster facts in nearly the same words | `src/data/ecosystem-lines.ts`: six lines (Eat This, Native Update, Tilawah, Trizlink, Capacitor Auth Manager, Waylock) kept this site's audience angle but now lead with a different roster fact | every line compared with every other host's line for the same product (sequence ratio under 0.7, different first four words); 0 pairs left across the 11 hosts | live page matches the build; IndexNow sent |
+
+Owner wording behind it: *"instead of repeating one same text … we write it from scratch in a different angle"* (rules-detail/ecosystem-showcase.md).
+
 ## all-in-one-shopify-docs#1 + projects-finalization-record#2 (A/B): feed, slash 404, thin docs home · 2026-12-18 · commits `9a9e1a1`, `9a98b74` · gh-pages `c6ae5cd`
 Status: live-verified 2026-12-18. `/`, `/ecosystem/`, `/sitemap.xml` and `/llms.txt` served byte-identical to `build/`; rendered at 1440 and 390 (no overflow, no errors). The ecosystem cards now carry this site's own 23 lines (`src/data/ecosystem-lines.ts`), so no line repeats the Growthify app's. IndexNow 200 (61 URLs).
 

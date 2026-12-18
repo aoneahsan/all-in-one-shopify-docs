@@ -6,6 +6,7 @@
  * never in it, and it is filtered again here so a later copy cannot slip it back in.
  */
 import roster from './ecosystem.json';
+import { DOCS_LINES } from './ecosystem-lines';
 
 export interface EcosystemProduct {
   id: string;
@@ -19,9 +20,9 @@ export interface EcosystemProduct {
 
 const CURRENT_PRODUCT_ID = 'growthify';
 
-export const ECOSYSTEM_PRODUCTS: readonly EcosystemProduct[] = (roster.products as EcosystemProduct[]).filter(
-  (product) => product.id !== CURRENT_PRODUCT_ID,
-);
+export const ECOSYSTEM_PRODUCTS: readonly EcosystemProduct[] = (roster.products as EcosystemProduct[])
+  .filter((product) => product.id !== CURRENT_PRODUCT_ID)
+  .map((product) => ({ ...product, line: DOCS_LINES[product.id] ?? product.line }));
 
 export const ECOSYSTEM_FEATURED: readonly EcosystemProduct[] = roster.featured.flatMap((id) =>
   ECOSYSTEM_PRODUCTS.filter((product) => product.id === id),

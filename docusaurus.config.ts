@@ -5,6 +5,7 @@ import { OTHER_PLATFORMS } from './src/data/platforms';
 import { OWNER_KEYWORDS, publisherGraph, SITE_URL } from './src/data/publisher';
 import docsFeed from './plugins/docs-feed';
 import externalLinks from './plugins/external-links';
+import localPaths from './plugins/local-paths';
 
 // ---------------------------------------------------------------------------
 // Growthify — Documentation site config
@@ -55,7 +56,7 @@ const config: Config = {
   // otherwise.
   trailingSlash: true,
 
-  plugins: [docsFeed],
+  plugins: [docsFeed, localPaths],
 
   markdown: {
     hooks: {

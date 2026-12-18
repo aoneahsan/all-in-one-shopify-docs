@@ -2,6 +2,9 @@ import { themes as prismThemes } from 'prism-react-renderer';
 import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import { OTHER_PLATFORMS } from './src/data/platforms';
+import { OWNER_KEYWORDS, publisherGraph, SITE_URL } from './src/data/publisher';
+import docsFeed from './plugins/docs-feed';
+import externalLinks from './plugins/external-links';
 
 // ---------------------------------------------------------------------------
 // Growthify — Documentation site config
@@ -9,8 +12,6 @@ import { OTHER_PLATFORMS } from './src/data/platforms';
 // Product: Growthify — 16-module growth & conversion suite for Shopify
 // App repo (private): https://github.com/aoneahsan/all-in-one-shopify
 // ---------------------------------------------------------------------------
-
-const SITE_URL = 'https://growthify-docs.aoneahsan.com';
 
 const config: Config = {
   title: 'Growthify Docs',
@@ -26,9 +27,8 @@ const config: Config = {
   onBrokenLinks: 'throw',
   onBrokenAnchors: 'warn',
 
-  // SEO + AI-citability head tags. JSON-LD payloads (WebSite, Organization,
-  // SoftwareApplication) help Google Rich Results, Perplexity, ChatGPT, and
-  // Claude extract structured entity data when citing this documentation.
+  // One publisher graph per page (Person, Zaions, the app with its real plans, this site), the same `@id`s the
+  // app's prerendered pages use: src/data/publisher.ts.
   headTags: [
     {
       tagName: 'meta',
@@ -41,72 +41,7 @@ const config: Config = {
     {
       tagName: 'script',
       attributes: { type: 'application/ld+json' },
-      innerHTML: JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'WebSite',
-        name: 'Growthify Documentation',
-        url: SITE_URL,
-        description:
-          'Documentation for Growthify, a 16-module growth and conversion suite for Shopify merchants — popups, reviews, bundles, cart upsells, cookie consent, analytics, SEO, OTP/COD, page builder, and product sourcing — in one embedded app. Author: Ahsan Mahmood.',
-        inLanguage: 'en',
-        publisher: {
-          '@type': 'Person',
-          name: 'Ahsan Mahmood',
-          url: 'https://aoneahsan.com',
-          email: 'aoneahsan@gmail.com',
-          sameAs: [
-            'https://linkedin.com/in/aoneahsan',
-            'https://github.com/aoneahsan',
-            'https://www.npmjs.com/~aoneahsan',
-          ],
-        },
-      }),
-    },
-    {
-      tagName: 'script',
-      attributes: { type: 'application/ld+json' },
-      innerHTML: JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'SoftwareApplication',
-        name: 'Growthify',
-        applicationCategory: 'BusinessApplication',
-        applicationSubCategory: 'Shopify App',
-        operatingSystem: 'Shopify (web)',
-        url: 'https://growthify.aoneahsan.com',
-        sameAs: SITE_URL,
-        offers: {
-          '@type': 'AggregateOffer',
-          lowPrice: '0',
-          highPrice: '199',
-          priceCurrency: 'USD',
-          offerCount: '4',
-        },
-        author: {
-          '@type': 'Person',
-          name: 'Ahsan Mahmood',
-          url: 'https://aoneahsan.com',
-        },
-        description:
-          'Growthify brings 16 storefront and admin modules into one embedded Shopify app: popups, reviews, wishlist, bundles, cart upsells, cookie consent, post-purchase upsells, reports, advanced analytics, OTP/COD, a page builder, and product sourcing. Each module toggles independently; only the JavaScript for enabled modules ships to the storefront.',
-      }),
-    },
-    {
-      tagName: 'script',
-      attributes: { type: 'application/ld+json' },
-      innerHTML: JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'Organization',
-        name: 'Ahsan Mahmood',
-        alternateName: 'aoneahsan',
-        url: 'https://aoneahsan.com',
-        email: 'aoneahsan@gmail.com',
-        sameAs: [
-          'https://linkedin.com/in/aoneahsan',
-          'https://github.com/aoneahsan',
-          'https://www.npmjs.com/~aoneahsan',
-          'https://aoneahsan.com',
-        ],
-      }),
+      innerHTML: JSON.stringify(publisherGraph()),
     },
   ],
 
@@ -115,7 +50,12 @@ const config: Config = {
     locales: ['en'],
   },
 
-  trailingSlash: false,
+  // GitHub Pages serves `<route>/index.html`, so the slashed URL is the one form that answers 200 directly; the
+  // slashless one 301s to it (owner decision 2026-11-27, SA-P26). `plugins/seo-contract.mts` fails the build
+  // otherwise.
+  trailingSlash: true,
+
+  plugins: [docsFeed],
 
   markdown: {
     hooks: {
@@ -140,11 +80,13 @@ const config: Config = {
             '**/__tests__/**',
             'MANUAL-TASKS.md',
             'PACKAGES.md',
+            'search-consoles/**',
           ],
           routeBasePath: '/',
           editUrl: 'https://github.com/aoneahsan/all-in-one-shopify-docs/edit/main/',
           showLastUpdateTime: true,
           breadcrumbs: true,
+          rehypePlugins: [externalLinks],
         },
         blog: false,
         theme: {
@@ -171,7 +113,7 @@ const config: Config = {
       {
         name: 'keywords',
         content:
-          'shopify app, conversion suite, shopify popups, product reviews, bundle discounts, cart upsell, cookie consent gdpr, shopify analytics, theme app extension, app proxy, remix shopify app, all-in-one shopify, growthify',
+          `shopify app, conversion suite, shopify popups, product reviews, bundle discounts, cart upsell, cookie consent gdpr, shopify analytics, theme app extension, app proxy, remix shopify app, all-in-one shopify, growthify, ${OWNER_KEYWORDS}`,
       },
       { name: 'author', content: 'Ahsan Mahmood' },
       { name: 'robots', content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' },
@@ -204,19 +146,19 @@ const config: Config = {
       },
       items: [
         { type: 'docSidebar', sidebarId: 'mainSidebar', position: 'left', label: 'Docs' },
-        { to: '/getting-started/installation', label: 'Get Started', position: 'left' },
-        { to: '/modules/overview', label: 'Modules', position: 'left' },
-        { to: '/developers', label: 'Developers', position: 'left' },
+        { to: '/getting-started/installation/', label: 'Get Started', position: 'left' },
+        { to: '/modules/overview/', label: 'Modules', position: 'left' },
+        { to: '/developers/', label: 'Developers', position: 'left' },
         {
           type: 'dropdown',
           label: 'Get Growthify',
           position: 'right',
           items: [
             ...OTHER_PLATFORMS.map((platform) => ({ label: platform.name, href: platform.href })),
-            { label: 'All apps', to: '/apps' },
+            { label: 'All apps', to: '/apps/' },
           ],
         },
-        { to: '/about-the-author', label: 'Author', position: 'right' },
+        { to: '/about-the-author/', label: 'Author', position: 'right' },
         { href: 'https://github.com/aoneahsan/all-in-one-shopify-docs', label: 'GitHub', position: 'right' },
       ],
     },
@@ -227,25 +169,30 @@ const config: Config = {
           title: 'Get Growthify',
           items: [
             ...OTHER_PLATFORMS.map((platform) => ({ label: platform.name, href: platform.href })),
-            { label: 'All apps', to: '/apps' },
+            { label: 'All apps', to: '/apps/' },
           ],
         },
         {
           title: 'Documentation',
           items: [
-            { label: 'Introduction', to: '/intro' },
-            { label: 'Installation', to: '/getting-started/installation' },
-            { label: 'Modules overview', to: '/modules/overview' },
-            { label: 'Storefront blocks', to: '/storefront/theme-blocks' },
-            { label: 'Storefront API', to: '/api/storefront-api' },
-            { label: 'Developers', to: '/developers' },
+            { label: 'Introduction', to: '/intro/' },
+            { label: 'Installation', to: '/getting-started/installation/' },
+            { label: 'Modules overview', to: '/modules/overview/' },
+            { label: 'Storefront blocks', to: '/storefront/theme-blocks/' },
+            { label: 'Storefront API', to: '/api/storefront-api/' },
+            { label: 'Developers', to: '/developers/' },
           ],
         },
         {
           title: 'Product',
           items: [
-            { label: 'Privacy', to: '/legal/privacy' },
-            { label: 'Terms', to: '/legal/terms' },
+            { label: 'Growthify home', href: 'https://growthify.aoneahsan.com/' },
+            { label: 'Pricing', href: 'https://growthify.aoneahsan.com/pricing' },
+            { label: 'Install Growthify', to: '/getting-started/installation/' },
+            { label: 'What changed (feed)', to: '/feed/' },
+            { label: 'Products from Zaions', to: '/ecosystem/' },
+            { label: 'Privacy', to: '/legal/privacy/' },
+            { label: 'Terms', to: '/legal/terms/' },
           ],
         },
         {

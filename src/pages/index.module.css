@@ -28,3 +28,13 @@
 .also { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .4rem 1rem; margin: 1.25rem 0 0; position: relative; }
 .also a { color: inherit; text-decoration: underline; min-height: 2.75rem; display: inline-flex; align-items: center; }
 .also span { opacity: .85; }
+
+/* Home body (2026-12-18): a reading column, guide lists with the link on its own line. */
+.body { max-width: 52rem; }
+.body section { margin-bottom: 2.5rem; }
+.guides { list-style: none; padding: 0; margin: 0; display: grid; gap: .9rem; }
+.guides li { display: grid; gap: .15rem; }
+.guides a { font-weight: 600; }
+.guides span { color: var(--ifm-color-emphasis-700); }
+.faq h3 { font-size: 1.05rem; margin-bottom: .35rem; }
+.updated { color: var(--ifm-color-emphasis-700); font-size: .9rem; }

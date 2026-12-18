@@ -1,0 +1,10 @@
+/* The band inverts the docs surface: dark on the light theme, light on the dark one, with Growthify's own accent. */
+.band { background: var(--ifm-color-emphasis-900); color: var(--ifm-color-emphasis-0); padding: 3rem 0; }
+.title { color: inherit; margin-bottom: .5rem; }
+.lead { max-width: 44rem; opacity: .9; margin-bottom: 1.5rem; }
+.grid { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.card { border: 1px solid color-mix(in srgb, currentColor 22%, transparent); border-radius: var(--ifm-card-border-radius, .5rem); padding: 1rem; display: flex; flex-direction: column; gap: .4rem; }
+.card p { margin: 0; flex: 1; opacity: .9; }
+.card a, .all { color: var(--ifm-color-primary-lighter); font-weight: 600; min-height: 2.75rem; display: inline-flex; align-items: center; }
+[data-theme='dark'] .card a, [data-theme='dark'] .all { color: var(--ifm-color-primary-darker); }
+.name { color: inherit; font-size: 1.05rem; margin: 0; }

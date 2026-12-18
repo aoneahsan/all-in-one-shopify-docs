@@ -1,0 +1,9 @@
+.lead { max-width: 46rem; }
+.grid { list-style: none; padding: 0; margin: 2rem 0; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); }
+.card { border: 1px solid var(--ifm-color-emphasis-300); border-radius: var(--ifm-card-border-radius, .5rem); padding: 1.25rem; display: flex; flex-direction: column; gap: .5rem; }
+.category { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: var(--ifm-color-emphasis-700); }
+.name { font-size: 1.2rem; margin: 0; }
+.facts { margin: 0; padding-left: 1.1rem; font-size: .92rem; }
+.links { display: flex; flex-direction: column; gap: .25rem; margin: auto 0 0; }
+.links a { min-height: 2.75rem; display: inline-flex; align-items: center; font-weight: 600; }
+.updated { color: var(--ifm-color-emphasis-700); font-size: .9rem; }

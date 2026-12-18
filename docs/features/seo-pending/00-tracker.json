@@ -4,7 +4,7 @@
   "module": "seo-pending",
   "repo": "aoneahsan/all-in-one-shopify-docs",
   "createdAt": "2026-11-30",
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-18",
   "priority": "urgent",
   "sourceIssues": [
     "aoneahsan/all-in-one-shopify-docs#1"
@@ -21,20 +21,20 @@
     {
       "id": "phase01",
       "title": "growthify-docs.aoneahsan.com (aoneahsan/all-in-one-shopify-docs#1)",
-      "status": "pending",
+      "status": "in_progress",
       "subTasks": [
         {
           "id": "phase01.1",
           "title": "1. 10 /compare pages not indexed. Google treats template-like comparison pages as low value. For each one: add verified specifics (price, limits, platforms, a who-should-pick-which section, the date checked, and a link to the competitor's own page), or merge the weak ones into the /compare hub and 3",
-          "status": "pending",
-          "note": "Source: aoneahsan/all-in-one-shopify-docs#1, reported 2026-11-27.",
+          "status": "in_progress",
+          "note": "Compare pages were enriched 2026-11-08 (prices, dated sources, nofollow). Hub data lastChecked 2026-11-07 is over the 30-day ceiling: refresh pending via /comparison-hub.",
           "awaitingUser": false
         },
         {
           "id": "phase01.2",
           "title": "2. 9 other content pages not indexed (full list below). For each: make sure it says something no sister site says, link to it from at least 2 related pages with descriptive anchor text, and keep its lastmod honest.",
-          "status": "pending",
-          "note": "<details><summary>Discovered - currently not indexed (18)</summary> Source: aoneahsan/all-in-one-shopify-docs#1, reported 2026-11-27.",
+          "status": "in_progress",
+          "note": "All 8 non-compare pages are now linked from the docs home with descriptive anchors (src/data/homeContent.ts POPULAR_GUIDES) and listed on /sitemap/ and /feed/; per-page uniqueness review not done. built, deploy pending (main session) 2026-12-18; build-output contract passes; live proof and Search Console validation still owed.",
           "awaitingUser": false
         }
       ]
@@ -42,34 +42,34 @@
     {
       "id": "phase02",
       "title": "Daily SEO run 2026-11-27 (PM): no RSS/Atom feed on growthify-docs.aoneahsan.com (aoneahsan/all-in-one-shopify-docs#1)",
-      "status": "pending",
+      "status": "in_progress",
       "subTasks": [
         {
           "id": "phase02.1",
           "title": "FEED-1. Generate `https://growthify-docs.aoneahsan.com/feed.xml` (RSS 2.0) at build time: one `<item>` per guide/changelog/release page with `title`, absolute `link`, `guid`, `pubDate` (last real content change, not build time) and a one-sentence `description`. Newest first, up to 50 items. Serve it",
-          "status": "pending",
-          "note": "Source: aoneahsan/all-in-one-shopify-docs#1, reported 2026-11-27.",
+          "status": "in_progress",
+          "note": "plugins/docs-feed.ts writes build/feed.xml (RSS 2.0, 50 newest, pubDate = git last update) + /feed/ page. built, deploy pending (main session) 2026-12-18; build-output contract passes; live proof and Search Console validation still owed.",
           "awaitingUser": false
         },
         {
           "id": "phase02.2",
           "title": "FEED-2. Add `<link rel=\"alternate\" type=\"application/rss+xml\" title=\"...\" href=\"https://growthify-docs.aoneahsan.com/feed.xml\">` to every page head.",
-          "status": "pending",
-          "note": "Source: aoneahsan/all-in-one-shopify-docs#1, reported 2026-11-27.",
+          "status": "in_progress",
+          "note": "Every page head carries the rss alternate link (docs-feed injectHtmlTags). built, deploy pending (main session) 2026-12-18; build-output contract passes; live proof and Search Console validation still owed.",
           "awaitingUser": false
         },
         {
           "id": "phase02.3",
           "title": "FEED-3. Optional: add `Sitemap: https://growthify-docs.aoneahsan.com/feed.xml` to robots.txt next to the sitemap line.",
-          "status": "pending",
-          "note": "Source: aoneahsan/all-in-one-shopify-docs#1, reported 2026-11-27.",
+          "status": "in_progress",
+          "note": "static/robots.txt: Sitemap: .../feed.xml. built, deploy pending (main session) 2026-12-18; build-output contract passes; live proof and Search Console validation still owed.",
           "awaitingUser": false
         },
         {
           "id": "phase02.4",
           "title": "FEED-4. Verify: `curl -sI https://growthify-docs.aoneahsan.com/feed.xml` returns 200 and the file validates (W3C feed validator).",
           "status": "pending",
-          "note": "Once it is live, the daily run submits it to Google Search Console, Bing and Yandex. Comment here with the deploy commit. Source: aoneahsan/all-in-one-shopify-docs#1, reported 2026-11-27.",
+          "note": "Needs the deploy, then curl -sI and the W3C validator.",
           "awaitingUser": false
         }
       ]
@@ -77,13 +77,41 @@
     {
       "id": "phase-2026-12-04",
       "title": "Daily audit 2026-12-04: Google 404 (aoneahsan/all-in-one-shopify-docs#1)",
-      "status": "pending",
+      "status": "in_progress",
       "subTasks": [
         {
           "id": "phase-2026-12-04.1",
           "title": "Trailing-slash URL /developers/ returns 404",
-          "status": "pending",
-          "note": "Google Search Console > Page indexing > Not found (404) lists https://growthify-docs.aoneahsan.com/developers/ (crawled 2026-11-30). Live 2026-12-04: /developers/ answers 404 while /developers answers 200 and is the URL in sitemap.xml and in the home page links. Make every trailing-slash variant 301 to the slashless URL (host rule or _redirects '/*/  /:splat  301'), then I'll run Validate fix. Source: aoneahsan/all-in-one-shopify-docs#1, reported 2026-12-04.",
+          "status": "in_progress",
+          "note": "Owner law 2026-11-27 overrules the asked 301-to-slashless: trailingSlash: true, every page <route>/index.html, so /developers/ answers 200 and /developers 301s to it. built, deploy pending (main session) 2026-12-18; build-output contract passes; live proof and Search Console validation still owed.",
+          "awaitingUser": false
+        }
+      ]
+    },
+    {
+      "id": "phase-2026-12-18-homes",
+      "title": "Docs home under 500 words, cross-links (aoneahsan/projects-finalization-record#2, section A and B)",
+      "status": "in_progress",
+      "subTasks": [
+        {
+          "id": "phase-2026-12-18-homes.1",
+          "title": "Docs home: 500+ words, intro, Start here, Popular guides, FAQ + FAQPage, last updated",
+          "status": "in_progress",
+          "note": "src/pages/index.tsx + src/data/homeContent.ts: intro 196 words, Start here 4, guides 12, FAQ 5 + FAQPage, last updated. built, deploy pending (main session) 2026-12-18; build-output contract passes; live proof and Search Console validation still owed.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase-2026-12-18-homes.2",
+          "title": "Links to product home, /pricing and install page from body and footer; More from Zaions + /ecosystem/",
+          "status": "in_progress",
+          "note": "Home body + footer Product column; src/theme/Footer wraps every page with More from Zaions; src/pages/ecosystem.tsx. built, deploy pending (main session) 2026-12-18; build-output contract passes; live proof and Search Console validation still owed.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase-2026-12-18-homes.3",
+          "title": "Publisher graph: Person @id, Zaions, SoftwareApplication offers",
+          "status": "in_progress",
+          "note": "src/data/publisher.ts via docusaurus.config.ts headTags; contract checks offers against docs/admin/billing-plans.md. built, deploy pending (main session) 2026-12-18; build-output contract passes; live proof and Search Console validation still owed.",
           "awaitingUser": false
         }
       ]

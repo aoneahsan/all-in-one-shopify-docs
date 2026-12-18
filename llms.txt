@@ -5,7 +5,7 @@
 
 ## Get Growthify
 
-- [All apps](https://growthify-docs.aoneahsan.com/apps): every released surface.
+- [All apps](https://growthify-docs.aoneahsan.com/apps/): every released surface.
 - [Growthify website](https://growthify.aoneahsan.com)
 
 ## About
@@ -18,65 +18,65 @@ This `llms.txt` follows the [llmstxt.org](https://llmstxt.org) spec — a struct
 
 ## Getting Started
 
-- [Introduction](https://growthify-docs.aoneahsan.com/intro): What Growthify is, who it's for, and how the suite is organised.
-- [Installation](https://growthify-docs.aoneahsan.com/getting-started/installation): Install from the Shopify App Store, enable the app embed, and add storefront blocks.
-- [Architecture](https://growthify-docs.aoneahsan.com/getting-started/architecture): How the Remix app, theme extension, app proxy, and web app fit together.
-- [Configuration](https://growthify-docs.aoneahsan.com/getting-started/configuration): App-embed settings, environment variables, and the app-proxy prefix.
+- [Introduction](https://growthify-docs.aoneahsan.com/intro/): What Growthify is, who it's for, and how the suite is organised.
+- [Installation](https://growthify-docs.aoneahsan.com/getting-started/installation/): Install from the Shopify App Store, enable the app embed, and add storefront blocks.
+- [Architecture](https://growthify-docs.aoneahsan.com/getting-started/architecture/): How the Remix app, theme extension, app proxy, and web app fit together.
+- [Configuration](https://growthify-docs.aoneahsan.com/getting-started/configuration/): App-embed settings, environment variables, and the app-proxy prefix.
 
 ## Modules
 
-- [Modules overview](https://growthify-docs.aoneahsan.com/modules/overview): The 16 entitlement modules, the 15 numbered module specs, and how they differ.
-- [Platform & Loader](https://growthify-docs.aoneahsan.com/modules/platform): The embed, the lazy loader, and per-module gating.
-- [Popups](https://growthify-docs.aoneahsan.com/modules/popups): Email-capture, spin-to-win, exit-intent, and announcement popups.
-- [Reviews](https://growthify-docs.aoneahsan.com/modules/reviews): Star ratings, moderation, verified-purchase badges, carousels.
-- [Wishlist](https://growthify-docs.aoneahsan.com/modules/wishlist): Save-for-later, shareable wishlists, recently viewed.
-- [Bundles](https://growthify-docs.aoneahsan.com/modules/bundles): Quantity breaks, BOGO, mix-and-match, frequently-bought-together.
-- [Cart](https://growthify-docs.aoneahsan.com/modules/cart): Cart drawer, free-shipping bar, cross-sell, donations, gift messages.
-- [Consent](https://growthify-docs.aoneahsan.com/modules/consent): GDPR cookie banner, consent language packs, audit log.
-- [Upsells](https://growthify-docs.aoneahsan.com/modules/upsells): Post-purchase and thank-you-page upsells.
-- [Analytics & Reports](https://growthify-docs.aoneahsan.com/modules/analytics-reports): Cohorts, LTV, UTM attribution, P&L, the report engine.
-- [OTP / COD](https://growthify-docs.aoneahsan.com/modules/otp-cod): Phone-OTP verification and cash-on-delivery controls.
-- [Page Builder](https://growthify-docs.aoneahsan.com/modules/page-builder): Section-based landing pages (hero, countdown, FAQ, CTA).
-- [Sourcing](https://growthify-docs.aoneahsan.com/modules/sourcing): Product sourcing and supplier sync.
+- [Modules overview](https://growthify-docs.aoneahsan.com/modules/overview/): The 16 entitlement modules, the 15 numbered module specs, and how they differ.
+- [Platform & Loader](https://growthify-docs.aoneahsan.com/modules/platform/): The embed, the lazy loader, and per-module gating.
+- [Popups](https://growthify-docs.aoneahsan.com/modules/popups/): Email-capture, spin-to-win, exit-intent, and announcement popups.
+- [Reviews](https://growthify-docs.aoneahsan.com/modules/reviews/): Star ratings, moderation, verified-purchase badges, carousels.
+- [Wishlist](https://growthify-docs.aoneahsan.com/modules/wishlist/): Save-for-later, shareable wishlists, recently viewed.
+- [Bundles](https://growthify-docs.aoneahsan.com/modules/bundles/): Quantity breaks, BOGO, mix-and-match, frequently-bought-together.
+- [Cart](https://growthify-docs.aoneahsan.com/modules/cart/): Cart drawer, free-shipping bar, cross-sell, donations, gift messages.
+- [Consent](https://growthify-docs.aoneahsan.com/modules/consent/): GDPR cookie banner, consent language packs, audit log.
+- [Upsells](https://growthify-docs.aoneahsan.com/modules/upsells/): Post-purchase and thank-you-page upsells.
+- [Analytics & Reports](https://growthify-docs.aoneahsan.com/modules/analytics-reports/): Cohorts, LTV, UTM attribution, P&L, the report engine.
+- [OTP / COD](https://growthify-docs.aoneahsan.com/modules/otp-cod/): Phone-OTP verification and cash-on-delivery controls.
+- [Page Builder](https://growthify-docs.aoneahsan.com/modules/page-builder/): Section-based landing pages (hero, countdown, FAQ, CTA).
+- [Sourcing](https://growthify-docs.aoneahsan.com/modules/sourcing/): Product sourcing and supplier sync.
 
 ## Storefront
 
-- [App embed](https://growthify-docs.aoneahsan.com/storefront/app-embed): The single `Growthify Embed` that injects `window.gfConfig` and boots the loader.
-- [Theme blocks](https://growthify-docs.aoneahsan.com/storefront/theme-blocks): The 72 Liquid app blocks — 5 body embeds, 1 head embed, 66 section blocks.
-- [App proxy](https://growthify-docs.aoneahsan.com/storefront/app-proxy): How storefront blocks reach the server at `/apps/growthify/api/storefront/*`.
+- [App embed](https://growthify-docs.aoneahsan.com/storefront/app-embed/): The single `Growthify Embed` that injects `window.gfConfig` and boots the loader.
+- [Theme blocks](https://growthify-docs.aoneahsan.com/storefront/theme-blocks/): The 72 Liquid app blocks — 5 body embeds, 1 head embed, 66 section blocks.
+- [App proxy](https://growthify-docs.aoneahsan.com/storefront/app-proxy/): How storefront blocks reach the server at `/apps/growthify/api/storefront/*`.
 
 ## Admin & APIs
 
-- [Admin features](https://growthify-docs.aoneahsan.com/admin/features): The 51 admin feature screens.
-- [Billing plans](https://growthify-docs.aoneahsan.com/admin/billing-plans): Free $0 / Pro $29 / Growth $79 / Scale $199, 14-day trials on paid tiers.
-- [Entitlements](https://growthify-docs.aoneahsan.com/admin/entitlements): How premium features are gated at request time.
-- [Storefront API](https://growthify-docs.aoneahsan.com/api/storefront-api): The 55 storefront routes behind the app proxy.
-- [Webhooks](https://growthify-docs.aoneahsan.com/api/webhooks): GDPR compliance webhooks, app/uninstalled, subscriptions, orders, products, inventory.
-- [Merchant API v1](https://growthify-docs.aoneahsan.com/api/merchant-api-v1): The read-only `saio_` bearer-key REST API — `/api/v1/me`, `/store`, `/usage`, `/reviews`, `/wishlist`, with cursor pagination, a 60-request-per-minute per-key budget, and a documented error-code table.
+- [Admin features](https://growthify-docs.aoneahsan.com/admin/features/): The 51 admin feature screens.
+- [Billing plans](https://growthify-docs.aoneahsan.com/admin/billing-plans/): Free $0 / Pro $29 / Growth $79 / Scale $199, 14-day trials on paid tiers.
+- [Entitlements](https://growthify-docs.aoneahsan.com/admin/entitlements/): How premium features are gated at request time.
+- [Storefront API](https://growthify-docs.aoneahsan.com/api/storefront-api/): The 55 storefront routes behind the app proxy.
+- [Webhooks](https://growthify-docs.aoneahsan.com/api/webhooks/): GDPR compliance webhooks, app/uninstalled, subscriptions, orders, products, inventory.
+- [Merchant API v1](https://growthify-docs.aoneahsan.com/api/merchant-api-v1/): The read-only `saio_` bearer-key REST API — `/api/v1/me`, `/store`, `/usage`, `/reviews`, `/wishlist`, with cursor pagination, a 60-request-per-minute per-key budget, and a documented error-code table.
 
 ## Developers
 
-- [Growthify for developers](https://growthify-docs.aoneahsan.com/developers): reach one store's Growthify data from your own code, an assistant, webhooks or a calendar feed, set up under Other apps on the web dashboard. Store data (settings, modules, campaigns, bundles and offers, rules, review moderation, reports) is read and changed; shopper records are read only with fixed fields. Per-store limits Free/Pro/Growth/Scale: keys 5/25/25/50, requests a day 5,000/50,000/50,000/100,000, webhook addresses 3/20/20/40, assistants 3/10/10/25, calendar feeds 2/10/10/20.
-- [Access keys](https://growthify-docs.aoneahsan.com/developers/access-keys): gfy_pat_ keys, reach and expiry, showing and replacing, moving from Merchant API v1 saio_ keys.
-- [The API](https://growthify-docs.aoneahsan.com/developers/api): base https://mldbdtltrxojmqzglupg.supabase.co/functions/v1/api/v1, every resource, errors, cursors, rate limits. OpenAPI 3.1: https://mldbdtltrxojmqzglupg.supabase.co/functions/v1/api/v1/openapi.json
-- [Assistants](https://growthify-docs.aoneahsan.com/developers/assistants): MCP at https://mldbdtltrxojmqzglupg.supabase.co/functions/v1/mcp for Claude, ChatGPT, Claude Code and Cursor; one store per connection; deletes wait for the merchant's yes.
-- [Webhooks](https://growthify-docs.aoneahsan.com/developers/webhooks): 23 events, Standard Webhooks signatures, Node and Python checks, retries. Ids, counts and totals only.
-- [Calendar feeds](https://growthify-docs.aoneahsan.com/developers/calendar-feeds): ICS feeds of campaign send times and offer dates for Google and Apple Calendar.
-- [Two-step sign-in](https://growthify-docs.aoneahsan.com/developers/two-step-sign-in): authenticator codes, recovery codes, 7-day remembered browser.
-- [Developer changelog](https://growthify-docs.aoneahsan.com/developers/changelog)
+- [Growthify for developers](https://growthify-docs.aoneahsan.com/developers/): reach one store's Growthify data from your own code, an assistant, webhooks or a calendar feed, set up under Other apps on the web dashboard. Store data (settings, modules, campaigns, bundles and offers, rules, review moderation, reports) is read and changed; shopper records are read only with fixed fields. Per-store limits Free/Pro/Growth/Scale: keys 5/25/25/50, requests a day 5,000/50,000/50,000/100,000, webhook addresses 3/20/20/40, assistants 3/10/10/25, calendar feeds 2/10/10/20.
+- [Access keys](https://growthify-docs.aoneahsan.com/developers/access-keys/): gfy_pat_ keys, reach and expiry, showing and replacing, moving from Merchant API v1 saio_ keys.
+- [The API](https://growthify-docs.aoneahsan.com/developers/api/): base https://mldbdtltrxojmqzglupg.supabase.co/functions/v1/api/v1, every resource, errors, cursors, rate limits. OpenAPI 3.1: https://mldbdtltrxojmqzglupg.supabase.co/functions/v1/api/v1/openapi.json
+- [Assistants](https://growthify-docs.aoneahsan.com/developers/assistants/): MCP at https://mldbdtltrxojmqzglupg.supabase.co/functions/v1/mcp for Claude, ChatGPT, Claude Code and Cursor; one store per connection; deletes wait for the merchant's yes.
+- [Webhooks](https://growthify-docs.aoneahsan.com/developers/webhooks/): 23 events, Standard Webhooks signatures, Node and Python checks, retries. Ids, counts and totals only.
+- [Calendar feeds](https://growthify-docs.aoneahsan.com/developers/calendar-feeds/): ICS feeds of campaign send times and offer dates for Google and Apple Calendar.
+- [Two-step sign-in](https://growthify-docs.aoneahsan.com/developers/two-step-sign-in/): authenticator codes, recovery codes, 7-day remembered browser.
+- [Developer changelog](https://growthify-docs.aoneahsan.com/developers/changelog/)
 
 ## Legal
 
-- [Privacy](https://growthify-docs.aoneahsan.com/legal/privacy)
-- [Terms](https://growthify-docs.aoneahsan.com/legal/terms)
+- [Privacy](https://growthify-docs.aoneahsan.com/legal/privacy/)
+- [Terms](https://growthify-docs.aoneahsan.com/legal/terms/)
 
 ## Author
 
-- [About the author](https://growthify-docs.aoneahsan.com/about-the-author): Ahsan Mahmood — full-stack engineer (https://aoneahsan.com).
+- [About the author](https://growthify-docs.aoneahsan.com/about-the-author/): Ahsan Mahmood — full-stack engineer (https://aoneahsan.com).
 
 ## White-label & licensing
 
-- [White-label licence](https://growthify-docs.aoneahsan.com/white-label): Growthify run under a buyer's own name, as their own app in their own Shopify Partner account; what each platform group covers (web today; the Android app is not on Google Play yet); licence versus source buyout. Prices live at https://growthify.aoneahsan.com/white-label/pricing.
-- [Setup](https://growthify-docs.aoneahsan.com/white-label/setup): the order a licensed copy goes live in, and who does each step.
-- [Updates and renewals](https://growthify-docs.aoneahsan.com/white-label/updates): six months included, 3, 6 or 12-month renewals counted from the later of today and the current end date.
-- [Verify a licence](https://growthify-docs.aoneahsan.com/white-label/verify): the licence key, the /.well-known/ licence file, and every verify answer.
+- [White-label licence](https://growthify-docs.aoneahsan.com/white-label/): Growthify run under a buyer's own name, as their own app in their own Shopify Partner account; what each platform group covers (web today; the Android app is not on Google Play yet); licence versus source buyout. Prices live at https://growthify.aoneahsan.com/white-label/pricing.
+- [Setup](https://growthify-docs.aoneahsan.com/white-label/setup/): the order a licensed copy goes live in, and who does each step.
+- [Updates and renewals](https://growthify-docs.aoneahsan.com/white-label/updates/): six months included, 3, 6 or 12-month renewals counted from the later of today and the current end date.
+- [Verify a licence](https://growthify-docs.aoneahsan.com/white-label/verify/): the licence key, the /.well-known/ licence file, and every verify answer.

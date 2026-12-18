@@ -101,3 +101,4 @@ Allow: /
 
 # --- Sitemap discovery ------------------------------------------------------
 Sitemap: https://growthify-docs.aoneahsan.com/sitemap.xml
+Sitemap: https://growthify-docs.aoneahsan.com/feed.xml

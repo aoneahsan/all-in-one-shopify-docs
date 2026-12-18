@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkall_in_one_shopify_docs=globalThis.webpackChunkall_in_one_shopify_docs||[]).push([[1970],{8111(s){s.exports=JSON.parse('{"name":"docs-feed","id":"default"}')}}]);

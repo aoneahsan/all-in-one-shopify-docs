@@ -19,6 +19,7 @@ import { ownPropertyTest, type RosterLinks } from '../src/data/linkPolicy.ts';
 import { PERSON_ID, PERSON_SAME_AS, PLANS, SITE_URL } from '../src/data/publisher.ts';
 
 const PAGE_EXCEPTIONS = new Set(['404.html']);
+const PROJECT_PAGE_URL = 'https://aoneahsan.com/projects/com.aoneahsan.growthify';
 
 function htmlFiles(dir: string, base = dir): string[] {
   return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
@@ -89,6 +90,8 @@ export function pageProblems(html: string, file: string, isOwn: (href: string) =
     if (prices !== PLANS.map((plan) => String(plan.priceUsd)).join(',')) problems.push(`offers ${prices} differ from the plans`);
   }
   if (!html.includes('id="more-from-zaions"') && !file.startsWith('ecosystem/')) problems.push('no "More from Zaions"');
+  // Search-audit "raise indexing odds", part 3: every page links Growthify's aoneahsan.com project page (footer).
+  if (!html.includes(`href="${PROJECT_PAGE_URL}"`) && !html.includes(`href=${PROJECT_PAGE_URL}`)) problems.push('no link to the Growthify project page');
   // Anchors inside inline scripts (Docusaurus's own "site did not load" banner) are not links on the page.
   const markup = html.replace(/<script\b[\s\S]*?<\/script>/g, ' ');
   for (const [anchor, href = ''] of markup.matchAll(/<a\b[^>]*href="([^"#]+)[^"]*"[^>]*>/g)) {

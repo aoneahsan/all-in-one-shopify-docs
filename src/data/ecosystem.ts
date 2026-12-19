@@ -11,6 +11,7 @@ import { DOCS_LINES } from './ecosystem-lines';
 export interface EcosystemProduct {
   id: string;
   name: string;
+  visitName?: string;
   category: string;
   url: string;
   docsUrl?: string | null;
@@ -31,6 +32,7 @@ export const ECOSYSTEM_FEATURED: readonly EcosystemProduct[] = roster.featured.f
 export const ECOSYSTEM_VENDORED_ON: string = roster.vendoredOn;
 
 export const CATEGORY_LABELS: Record<string, string> = {
+  portfolio: 'Portfolio',
   'web-app': 'Web app',
   'mobile-app': 'Android app',
   package: 'npm package',

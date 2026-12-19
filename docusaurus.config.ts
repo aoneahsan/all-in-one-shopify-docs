@@ -200,6 +200,7 @@ const config: Config = {
           title: 'Built by Ahsan Mahmood',
           items: [
             { label: 'aoneahsan.com', href: 'https://aoneahsan.com' },
+            { label: 'The Growthify project page', href: 'https://aoneahsan.com/projects/com.aoneahsan.growthify' },
             { label: 'LinkedIn', href: 'https://linkedin.com/in/aoneahsan' },
             { label: 'GitHub', href: 'https://github.com/aoneahsan' },
             { label: 'npm packages', href: 'https://www.npmjs.com/~aoneahsan' },

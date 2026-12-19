@@ -7,6 +7,8 @@
  * or a sibling host already states.
  */
 export const DOCS_LINES: Readonly<Record<string, string>> = {
+  'aoneahsan-portfolio': 'For a store owner with an idea and no developer: one full-stack engineer in Lahore who works with clients worldwide.',
+  slackvault: 'For teams that want their Slack messages outside Slack, as JSON, CSV, HTML or Markdown files they can open anywhere.',
   achat:
     'For anyone who would rather share a username or QR code than a phone number, with anonymous rooms when no account fits.',
   callvault:

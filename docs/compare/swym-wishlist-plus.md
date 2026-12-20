@@ -3,15 +3,15 @@ id: swym-wishlist-plus
 title: Moving from Swym Wishlist Plus to Growthify
 sidebar_label: Swym Wishlist Plus
 slug: /compare/swym-wishlist-plus
-description: "What moving from Swym Wishlist Plus to Growthify would involve today, with Swym Wishlist Plus's plan prices and listed features, checked November 7, 2026."
+description: "What moving from Swym Wishlist Plus to Growthify would involve today, with Swym Wishlist Plus's plan prices and listed features, checked December 20, 2026."
 keywords: [swym wishlist plus alternative, moving from swym wishlist plus, growthify, shopify app comparison]
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from Swym Wishlist Plus to Growthify
 
-**Last checked November 7, 2026.** Swym Wishlist Plus is a wishlist app priced by wishlist actions a month, with price-drop and restock alerts, POS access to wishlists and APIs on the top plan. <a href="https://apps.shopify.com/swym-relay" target="_blank" rel="noopener noreferrer nofollow">Swym's listing</a> is what we checked.
+**Last checked December 20, 2026.** Swym Wishlist Plus is a wishlist app priced by wishlist actions a month, with price-drop and restock alerts, POS access to wishlists and APIs on the top plan. <a href="https://apps.shopify.com/swym-relay" target="_blank" rel="noopener noreferrer nofollow">Swym's listing</a> is what we checked.
 
 Swym is worth its price when the wishlist is a core part of how your shoppers buy: multiple lists, sharing, POS access, and a 30-day trial to prove it. Growthify's wishlist holds 500 items on the free plan and 5,000 on Pro. If that covers you, the question is whether $29.99 a month for that one block is worth paying.
 

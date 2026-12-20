@@ -3,6 +3,16 @@
 Newest entry first. Format: `aoneahsan-cccs-search-issue-remediation` (references/templates.md). This folder is
 excluded from the published site (`docusaurus.config.ts` docs `exclude`).
 
+## 2026-12-20 — "Moving from" guides: rival facts checked again
+
+**Why.** The prices and feature rows on the compare guides were last read on 2026-11-07, past the 30-day limit.
+
+**Fix.** Thirteen guides now carry December 20, 2026. Growave's and Yotpo's Shopify listings read "not currently available", so both guides take their plans from the maker's own pricing page, link to it, and show No in the App Store row. Growave gains its $999 Unlimited plan and loses "free up to 200 orders". Yotpo's Pro is $169 a month at up to 500 orders, with a line explaining that the earlier $119 was a smaller tier. Omnisend's two paid rows note the 30% off the first 3 months offer beside the usual price. Wooview's listing is also unavailable and its own site shows no prices, so its guide keeps the November 7 rows and says so in its second paragraph. The index explains why its date is still November 7.
+
+**Retest.** Open `/compare/growave`: five plan rows sourced to growave.io, nofollow. Open `/compare/wooview`: the December 20 note sits under the first paragraph.
+
+**Live proof.** pending deploy.
+
 ## 2026-12-19 — "More from Zaions" in the owner's order
 
 The vendored roster follows the owner's order of 2026-12-19 (`projects-finalization-record` commit `18807c9`). The band before the footer shows every product with a `mainOrder`, lowest number first, without this host's own product. `/ecosystem` shows every product, main ones first, then the rest by id. aoneahsan.com (button "Visit aoneahsan.com") and SlackVault joined the list, each with a line written for this site.

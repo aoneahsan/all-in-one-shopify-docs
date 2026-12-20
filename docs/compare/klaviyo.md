@@ -3,15 +3,15 @@ id: klaviyo
 title: Moving from Klaviyo to Growthify
 sidebar_label: Klaviyo
 slug: /compare/klaviyo
-description: "What moving from Klaviyo to Growthify would involve today, with Klaviyo's plan prices and listed features, checked November 7, 2026."
+description: "What moving from Klaviyo to Growthify would involve today, with Klaviyo's plan prices and listed features, checked December 20, 2026."
 keywords: [klaviyo alternative, moving from klaviyo, growthify, shopify app comparison]
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from Klaviyo to Growthify
 
-**Last checked November 7, 2026.** Klaviyo is an email, SMS and WhatsApp marketing platform with signup forms, abandoned-checkout flows and segmentation. It's free up to 250 profiles and billed by contacts beyond that. <a href="https://apps.shopify.com/klaviyo-email-marketing" target="_blank" rel="noopener noreferrer nofollow">Klaviyo's Shopify listing</a> is where these facts came from.
+**Last checked December 20, 2026.** Klaviyo is an email, SMS and WhatsApp marketing platform with signup forms, abandoned-checkout flows and segmentation. It's free up to 250 profiles and billed by contacts beyond that. <a href="https://apps.shopify.com/klaviyo-email-marketing" target="_blank" rel="noopener noreferrer nofollow">Klaviyo's Shopify listing</a> is where these facts came from.
 
 If email and SMS are where most of your sales start, Klaviyo is built for you: predictive segments, send-time optimization and 350-plus integrations sit behind every send. Growthify treats campaigns and abandoned-cart emails as one module beside reviews and bundles. It sends through an email provider you already pay for, and the bill isn't tied to your contact count.
 

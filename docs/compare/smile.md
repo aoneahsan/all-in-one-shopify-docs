@@ -3,15 +3,15 @@ id: smile
 title: Moving from Smile.io to Growthify
 sidebar_label: Smile.io
 slug: /compare/smile
-description: "What moving from Smile.io to Growthify would involve today, with Smile.io's plan prices and listed features, checked November 7, 2026."
+description: "What moving from Smile.io to Growthify would involve today, with Smile.io's plan prices and listed features, checked December 20, 2026."
 keywords: [smile.io alternative, moving from smile.io, growthify, shopify app comparison]
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from Smile.io to Growthify
 
-**Last checked November 7, 2026.** Smile.io is a loyalty app with points, VIP tiers and referrals, free up to 200 orders a month and priced by monthly orders above that. <a href="https://apps.shopify.com/smile-io" target="_blank" rel="noopener noreferrer nofollow">Smile.io's listing</a> is where we read this.
+**Last checked December 20, 2026.** Smile.io is a loyalty app with points, VIP tiers and referrals, free up to 200 orders a month and priced by monthly orders above that. <a href="https://apps.shopify.com/smile-io" target="_blank" rel="noopener noreferrer nofollow">Smile.io's listing</a> is where we read this.
 
 When the brief is a loyalty program and nothing else, Smile.io covers it: points and referrals free up to 200 orders, POS support, and on the Growth plan, benchmark reports against other programs. Growthify is for a store where loyalty is one of several modules it pays for, sitting on the same Growth plan as reports and B2B pricing rather than on a separate bill that rises with orders.
 

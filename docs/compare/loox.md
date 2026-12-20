@@ -3,15 +3,15 @@ id: loox
 title: Moving from Loox to Growthify
 sidebar_label: Loox
 slug: /compare/loox
-description: "What moving from Loox to Growthify would involve today, with Loox's plan prices and listed features, checked November 7, 2026."
+description: "What moving from Loox to Growthify would involve today, with Loox's plan prices and listed features, checked December 20, 2026."
 keywords: [loox alternative, moving from loox, growthify, shopify app comparison]
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from Loox to Growthify
 
-**Last checked November 7, 2026.** Loox is a photo and video reviews app with a free plan up to 500 orders, AI sorting and summaries on paid plans, and discounts offered in exchange for photo reviews. <a href="https://apps.shopify.com/loox" target="_blank" rel="noopener noreferrer nofollow">Loox's listing</a> has the full picture.
+**Last checked December 20, 2026.** Loox is a photo and video reviews app with a free plan up to 500 orders, AI sorting and summaries on paid plans, and discounts offered in exchange for photo reviews. <a href="https://apps.shopify.com/loox" target="_blank" rel="noopener noreferrer nofollow">Loox's listing</a> has the full picture.
 
 If visual reviews carry your store, Loox is made for that, and from $49.99 a month it adds AI sorting, highlights and translations of those reviews, plus referrals. Growthify is the other route: reviews folded into one app with popups, bundles and loyalty. Its Pro plan is $29, and the reviews module meters 1,000 reviews there.
 

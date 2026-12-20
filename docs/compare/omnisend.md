@@ -3,15 +3,15 @@ id: omnisend
 title: Moving from Omnisend to Growthify
 sidebar_label: Omnisend
 slug: /compare/omnisend
-description: "What moving from Omnisend to Growthify would involve today, with Omnisend's plan prices and listed features, checked November 7, 2026."
+description: "What moving from Omnisend to Growthify would involve today, with Omnisend's plan prices and listed features, checked December 20, 2026."
 keywords: [omnisend alternative, moving from omnisend, growthify, shopify app comparison]
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from Omnisend to Growthify
 
-**Last checked November 7, 2026.** Omnisend is an email and SMS marketing app with popups, signup forms and abandoned-cart automations. A list of up to 250 contacts is free; past that, the price follows list size. <a href="https://apps.shopify.com/omnisend" target="_blank" rel="noopener noreferrer nofollow">Omnisend's listing</a> has the details.
+**Last checked December 20, 2026.** Omnisend is an email and SMS marketing app with popups, signup forms and abandoned-cart automations. A list of up to 250 contacts is free; past that, the price follows list size. <a href="https://apps.shopify.com/omnisend" target="_blank" rel="noopener noreferrer nofollow">Omnisend's listing</a> has the details.
 
 Omnisend's appeal is one vendor for all of it: sending, templates, popups, automations and SMS, with a free tier while the list is small. Growthify fits a store whose list already sits with a provider and that wants popups, the abandoned-cart sequence and campaign screens on the same bill as reviews, bundles and loyalty.
 
@@ -36,8 +36,8 @@ As Omnisend's listing showed them. Growthify's own plans are on the [plans page]
 | Plan | Price | Terms | Source |
 |---|---|---|---|
 | Free | $0 a month | Email up to 250 people, 500 emails per month; external charges may be billed by Omnisend | <a href="https://apps.shopify.com/omnisend" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Standard | $16 a month | Covers up to 500 contacts and rises as the list grows; 6,000 emails per month | <a href="https://apps.shopify.com/omnisend" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Pro | $59 a month | Covers up to 2,500 contacts and rises as the list grows; unlimited emails | <a href="https://apps.shopify.com/omnisend" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Standard | $16 a month | Covers up to 500 contacts and rises as the list grows; 6,000 emails per month; the listing showed 30% off the first 3 months | <a href="https://apps.shopify.com/omnisend" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Pro | $59 a month | Covers up to 2,500 contacts and rises as the list grows; unlimited emails; the listing showed 30% off the first 3 months | <a href="https://apps.shopify.com/omnisend" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 ## Row by row
 

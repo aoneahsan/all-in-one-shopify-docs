@@ -3,15 +3,15 @@ id: pagefly
 title: Moving from PageFly to Growthify
 sidebar_label: PageFly
 slug: /compare/pagefly
-description: "What moving from PageFly to Growthify would involve today, with PageFly's plan prices and listed features, checked November 7, 2026."
+description: "What moving from PageFly to Growthify would involve today, with PageFly's plan prices and listed features, checked December 20, 2026."
 keywords: [pagefly alternative, moving from pagefly, growthify, shopify app comparison]
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from PageFly to Growthify
 
-**Last checked November 7, 2026.** PageFly is a page builder with AI page generation, A/B tests, heatmaps and a cart drawer in beta, free for one published page or section. <a href="https://apps.shopify.com/pagefly" target="_blank" rel="noopener noreferrer nofollow">PageFly's listing</a> is the source here.
+**Last checked December 20, 2026.** PageFly is a page builder with AI page generation, A/B tests, heatmaps and a cart drawer in beta, free for one published page or section. <a href="https://apps.shopify.com/pagefly" target="_blank" rel="noopener noreferrer nofollow">PageFly's listing</a> is the source here.
 
 If landing pages are where you spend your week, PageFly is the specialist: 320-plus templates, AI page generation, A/B tests and heatmaps, with one page free. Growthify's page builder is for a store that finds one useful without it being the main job, and wants it on the same subscription as the popups, reviews and bundles those pages will carry.
 

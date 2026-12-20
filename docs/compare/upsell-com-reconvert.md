@@ -3,15 +3,15 @@ id: upsell-com-reconvert
 title: Moving from Upsell.com to Growthify
 sidebar_label: Upsell.com
 slug: /compare/upsell-com-reconvert
-description: "What moving from Upsell.com to Growthify would involve today, with Upsell.com's plan prices and listed features, checked November 7, 2026."
+description: "What moving from Upsell.com to Growthify would involve today, with Upsell.com's plan prices and listed features, checked December 20, 2026."
 keywords: [upsell.com alternative, moving from upsell.com, growthify, shopify app comparison]
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from Upsell.com to Growthify
 
-**Last checked November 7, 2026.** Upsell.com, formerly ReConvert, is an upsell app covering product, cart, checkout, thank-you page and one-click post-purchase offers. It's free up to 50 orders and priced by orders or upsell revenue after that. <a href="https://apps.shopify.com/reconvert-upsell-cross-sell" target="_blank" rel="noopener noreferrer nofollow">Upsell.com's listing</a> is our source.
+**Last checked December 20, 2026.** Upsell.com, formerly ReConvert, is an upsell app covering product, cart, checkout, thank-you page and one-click post-purchase offers. It's free up to 50 orders and priced by orders or upsell revenue after that. <a href="https://apps.shopify.com/reconvert-upsell-cross-sell" target="_blank" rel="noopener noreferrer nofollow">Upsell.com's listing</a> is our source.
 
 If post-purchase funnels with A/B tests are the work in front of you, Upsell.com is shaped around them, and a plan that starts at $9.99 and grows with your order count suits a small store. Growthify puts cart cross-sells, bundles and the thank-you page upsell on one flat plan instead of a separate bill stepped by orders.
 

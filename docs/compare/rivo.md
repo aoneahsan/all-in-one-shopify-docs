@@ -3,15 +3,15 @@ id: rivo
 title: Moving from Rivo to Growthify
 sidebar_label: Rivo
 slug: /compare/rivo
-description: "What moving from Rivo to Growthify would involve today, with Rivo's plan prices and listed features, checked November 7, 2026."
+description: "What moving from Rivo to Growthify would involve today, with Rivo's plan prices and listed features, checked December 20, 2026."
 keywords: [rivo alternative, moving from rivo, growthify, shopify app comparison]
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from Rivo to Growthify
 
-**Last checked November 7, 2026.** Rivo is a loyalty, rewards and referrals app with a free points program up to 200 orders and a Scale plan whose price is capped at $499 a month however many orders you take. <a href="https://apps.shopify.com/rivo-loyalty" target="_blank" rel="noopener noreferrer nofollow">Rivo's listing</a> is the source.
+**Last checked December 20, 2026.** Rivo is a loyalty, rewards and referrals app with a free points program up to 200 orders and a Scale plan whose price is capped at $499 a month however many orders you take. <a href="https://apps.shopify.com/rivo-loyalty" target="_blank" rel="noopener noreferrer nofollow">Rivo's listing</a> is the source.
 
 Two things set Rivo apart: a developer toolkit for custom work, and that $499 cap, which you can plan a budget around at high order volumes. Growthify suits a store where loyalty and referrals on its Growth plan are enough, and where it's handier to have them in the same app as popups, reviews and bundles.
 

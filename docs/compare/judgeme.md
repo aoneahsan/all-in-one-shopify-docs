@@ -3,15 +3,15 @@ id: judgeme
 title: Moving from Judge.me to Growthify
 sidebar_label: Judge.me
 slug: /compare/judgeme
-description: "What moving from Judge.me to Growthify would involve today, with Judge.me's plan prices and listed features, checked November 7, 2026."
+description: "What moving from Judge.me to Growthify would involve today, with Judge.me's plan prices and listed features, checked December 20, 2026."
 keywords: [judge.me alternative, moving from judge.me, growthify, shopify app comparison]
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from Judge.me to Growthify
 
-**Last checked November 7, 2026.** Judge.me is a product reviews app with an unlimited free plan and one $15 paid plan that adds coupons, referrals and integrations. <a href="https://apps.shopify.com/judgeme" target="_blank" rel="noopener noreferrer nofollow">Judge.me's listing</a> is what we read.
+**Last checked December 20, 2026.** Judge.me is a product reviews app with an unlimited free plan and one $15 paid plan that adds coupons, referrals and integrations. <a href="https://apps.shopify.com/judgeme" target="_blank" rel="noopener noreferrer nofollow">Judge.me's listing</a> is what we read.
 
 Judge.me does reviews thoroughly: unlimited reviews and photos on the free plan, syndication to Google, Meta and the Shop app, and imports from most other review apps. If reviews are the one thing you need done well, that's hard to argue with. Growthify makes sense when reviews are one of several apps on your bill. Its reviews module sits on the free plan with popups and a wishlist, metering 100 reviews there and 1,000 on Pro.
 

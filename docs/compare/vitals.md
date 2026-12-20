@@ -3,15 +3,15 @@ id: vitals
 title: Moving from Vitals to Growthify
 sidebar_label: Vitals
 slug: /compare/vitals
-description: "What moving from Vitals to Growthify would involve today, with Vitals's plan prices and listed features, checked November 7, 2026."
+description: "What moving from Vitals to Growthify would involve today, with Vitals's plan prices and listed features, checked December 20, 2026."
 keywords: [vitals alternative, moving from vitals, growthify, shopify app comparison]
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from Vitals to Growthify
 
-**Last checked November 7, 2026.** Vitals is a paid all-in-one app: reviews, bundles, upsells, popups, wishlists and 40-plus other tools under one subscription, priced by monthly orders. <a href="https://apps.shopify.com/vitals" target="_blank" rel="noopener noreferrer nofollow">See Vitals on the App Store</a>.
+**Last checked December 20, 2026.** Vitals is a paid all-in-one app: reviews, bundles, upsells, popups, wishlists and 40-plus other tools under one subscription, priced by monthly orders. <a href="https://apps.shopify.com/vitals" target="_blank" rel="noopener noreferrer nofollow">See Vitals on the App Store</a>.
 
 Both put many storefront tools under one subscription, so the differences are specific. Vitals installs today, has visitor replays and heatmaps, and gives you a 7-day trial, which suits you if $29.99 a month fits your order volume. Growthify has a free plan, a $29 Pro plan priced by storefront views instead of orders, and counts loyalty, referrals, cookie consent and abandoned-cart emails among its 16 modules.
 

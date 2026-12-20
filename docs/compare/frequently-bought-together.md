@@ -3,15 +3,15 @@ id: frequently-bought-together
 title: Moving from Frequently Bought Together to Growthify
 sidebar_label: Frequently Bought Together
 slug: /compare/frequently-bought-together
-description: "What moving from Frequently Bought Together to Growthify would involve today, with Frequently Bought Together's plan prices and listed features, checked November 7, 2026."
+description: "What moving from Frequently Bought Together to Growthify would involve today, with Frequently Bought Together's plan prices and listed features, checked December 20, 2026."
 keywords: [frequently bought together alternative, moving from frequently bought together, growthify, shopify app comparison]
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from Frequently Bought Together to Growthify
 
-**Last checked November 7, 2026.** Frequently Bought Together is a bundle recommendation app. It shows one-click add-to-cart bundles on product and cart pages, with four bundle discount types and a free plan of three manual bundles. <a href="https://apps.shopify.com/frequently-bought-together" target="_blank" rel="noopener noreferrer nofollow">Its listing</a> is where these facts came from.
+**Last checked December 20, 2026.** Frequently Bought Together is a bundle recommendation app. It shows one-click add-to-cart bundles on product and cart pages, with four bundle discount types and a free plan of three manual bundles. <a href="https://apps.shopify.com/frequently-bought-together" target="_blank" rel="noopener noreferrer nofollow">Its listing</a> is where these facts came from.
 
 One well-placed bundle widget with automatic recommendations: if that's the job, Frequently Bought Together does it, and $9.99 a month is sized for a small store. Growthify suits you if you want bundles, quantity breaks and BOGO inside the same app as your cart drawer, reviews and popups. Those bundle features start on its Pro plan.
 

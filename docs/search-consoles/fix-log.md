@@ -5,13 +5,15 @@ excluded from the published site (`docusaurus.config.ts` docs `exclude`).
 
 ## 2026-12-20 — "Moving from" guides: rival facts checked again
 
+Status: live since 2026-12-20, commit `e87e20d`, gh-pages `b75f409b`. Seen at 1440 and 390; live pages match the build; IndexNow 200.
+
 **Why.** The prices and feature rows on the compare guides were last read on 2026-11-07, past the 30-day limit.
 
 **Fix.** Thirteen guides now carry December 20, 2026. Growave's and Yotpo's Shopify listings read "not currently available", so both guides take their plans from the maker's own pricing page, link to it, and show No in the App Store row. Growave gains its $999 Unlimited plan and loses "free up to 200 orders". Yotpo's Pro is $169 a month at up to 500 orders, with a line explaining that the earlier $119 was a smaller tier. Omnisend's two paid rows note the 30% off the first 3 months offer beside the usual price. Wooview's listing is also unavailable and its own site shows no prices, so its guide keeps the November 7 rows and says so in its second paragraph. The index explains why its date is still November 7.
 
 **Retest.** Open `/compare/growave`: five plan rows sourced to growave.io, nofollow. Open `/compare/wooview`: the December 20 note sits under the first paragraph.
 
-**Live proof.** pending deploy.
+**Live proof.** See the status line.
 
 ## 2026-12-19 — "More from Zaions" in the owner's order
 
@@ -27,7 +29,7 @@ The build's contract counts the band's followed product links, so a short or mis
 
 **Contract.** `plugins/seo-contract.mts:22` + `pageProblems` require the href on every built page. Removing it from `build/about-the-author/index.html` fails ("about-the-author/index.html: no link to the Growthify project page", exit 1); restored, "seo-contract: build passes".
 
-**Live proof.** pending deploy (gh-pages).
+**Live proof.** live 2026-12-20 (gh-pages).
 
 ## More from Zaions: lines from this site's own angle · 2026-12-18
 

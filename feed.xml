@@ -5,357 +5,357 @@
     <link>https://growthify-docs.aoneahsan.com/</link>
     <description>The Growthify documentation pages, newest change first: installation, every module, the storefront blocks, the APIs and the comparisons.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://growthify-docs.aoneahsan.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Moving to Growthify from another Shopify app</title>
+      <title>About the author</title>
+      <link>https://growthify-docs.aoneahsan.com/about-the-author/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/about-the-author/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Growthify is built by Ahsan Mahmood, a full-stack engineer specialising in Shopify, Capacitor and React applications, and the founder of Zaions.</description>
+    </item>
+    <item>
+      <title>Growthify plans: Free, Pro, Growth, Scale</title>
+      <link>https://growthify-docs.aoneahsan.com/admin/billing-plans/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/admin/billing-plans/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Growthify bills through Shopify App Subscriptions: Free at $0, Pro at $29, Growth at $79 and Scale at $199 a month, with a 14-day trial on every paid tier.</description>
+    </item>
+    <item>
+      <title>How Growthify gates modules by plan</title>
+      <link>https://growthify-docs.aoneahsan.com/admin/entitlements/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/admin/entitlements/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How Growthify gates its 16 modules at request time: a plan rank check, an active-subscription check, a per-shop entitlement row and a monthly usage ceiling.</description>
+    </item>
+    <item>
+      <title>Growthify admin feature screens</title>
+      <link>https://growthify-docs.aoneahsan.com/admin/features/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/admin/features/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The 50 Growthify feature screens in the embedded Shopify admin, grouped by SEO, marketing, merchandising, cart and pricing, and fulfilment and operations.</description>
+    </item>
+    <item>
+      <title>Merchant API v1</title>
+      <link>https://growthify-docs.aoneahsan.com/api/merchant-api-v1/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/api/merchant-api-v1/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Growthify Merchant API v1 is a read-only REST interface. Authenticate with a saio_ bearer key, read your store, usage, reviews and wishlist demand.</description>
+    </item>
+    <item>
+      <title>Storefront API: 55 app-proxy endpoints</title>
+      <link>https://growthify-docs.aoneahsan.com/api/storefront-api/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/api/storefront-api/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The Growthify storefront endpoints served behind the Shopify App Proxy, the guards every one of them runs, and the response headers that report rate and usage.</description>
+    </item>
+    <item>
+      <title>Shopify webhooks: GDPR and lifecycle</title>
+      <link>https://growthify-docs.aoneahsan.com/api/webhooks/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/api/webhooks/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The ten Shopify webhook topics Growthify subscribes to, what each handler writes, how GDPR erasure is logged, and why a failed erasure is retried.</description>
+    </item>
+    <item>
+      <title>Growthify architecture and data flow</title>
+      <link>https://growthify-docs.aoneahsan.com/getting-started/architecture/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/getting-started/architecture/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How the Growthify Remix backend, theme app extension, app proxy and web app fit together, and why one embed loads one loader on the storefront.</description>
+    </item>
+    <item>
+      <title>Configure the embed and app proxy</title>
+      <link>https://growthify-docs.aoneahsan.com/getting-started/configuration/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/getting-started/configuration/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The Growthify app-embed settings, the Shopify app proxy prefix and subpath, and the environment contract that the Remix backend validates when it boots.</description>
+    </item>
+    <item>
+      <title>Install Growthify and turn on the embed</title>
+      <link>https://growthify-docs.aoneahsan.com/getting-started/installation/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/getting-started/installation/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How to install Growthify on a Shopify store, enable the required Growthify Embed app embed, add theme blocks, and verify the install actually works.</description>
+    </item>
+    <item>
+      <title>Introduction to Growthify for merchants</title>
+      <link>https://growthify-docs.aoneahsan.com/intro/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/intro/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Growthify is a growth and conversion suite for Shopify, delivered as one embedded app plus a theme extension. Learn what it includes and how it is built.</description>
+    </item>
+    <item>
+      <title>Growthify privacy summary for merchants</title>
+      <link>https://growthify-docs.aoneahsan.com/legal/privacy/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/legal/privacy/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A documentation summary of what Growthify processes, where it is stored, how long it is kept, and how the three GDPR webhooks export and erase it.</description>
+    </item>
+    <item>
+      <title>Growthify terms of service, summarised</title>
+      <link>https://growthify-docs.aoneahsan.com/legal/terms/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/legal/terms/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A documentation summary of the Growthify Terms of Service: billing and cancellation, acceptable use, BYOK responsibility and the liability cap on claims.</description>
+    </item>
+    <item>
+      <title>Shopify analytics and reports module</title>
+      <link>https://growthify-docs.aoneahsan.com/modules/analytics-reports/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/analytics-reports/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Growthify analytics covers usage meters, module funnels, period filtering and daily trends, with a report engine and error tracking underneath.</description>
+    </item>
+    <item>
+      <title>Shopify bundles and quantity breaks</title>
+      <link>https://growthify-docs.aoneahsan.com/modules/bundles/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/bundles/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Growthify bundles cover quantity breaks, BOGO and mix-and-match, applied at checkout through Shopify Functions rather than fragile cart scripts.</description>
+    </item>
+    <item>
+      <title>Shopify cart drawer and cart upsells</title>
+      <link>https://growthify-docs.aoneahsan.com/modules/cart/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/cart/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Growthify turns the cart into a conversion surface with a slide-out drawer, free-shipping progress, cross-sell, add-ons, gift messages and a terms checkbox.</description>
+    </item>
+    <item>
+      <title>GDPR cookie consent banner for Shopify</title>
+      <link>https://growthify-docs.aoneahsan.com/modules/consent/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/consent/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Growthify cookie consent gives you a configurable banner, category toggles, script blocking until consent, region rules, language packs and an audit log.</description>
+    </item>
+    <item>
+      <title>OTP checks and cash on delivery</title>
+      <link>https://growthify-docs.aoneahsan.com/modules/otp-cod/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/otp-cod/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Growthify OTP/COD reduces fake cash-on-delivery orders with phone verification, rate-limited codes, attempt caps and auto-cancel for unverified orders.</description>
+    </item>
+    <item>
+      <title>Growthify modules: the capability map</title>
+      <link>https://growthify-docs.aoneahsan.com/modules/overview/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/overview/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The 16 entitlement modules and 15 numbered module specs that make up Growthify, how they differ, and how each one reaches the storefront or admin.</description>
+    </item>
+    <item>
+      <title>Shopify landing page builder sections</title>
+      <link>https://growthify-docs.aoneahsan.com/modules/page-builder/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/page-builder/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Growthify builds landing pages from reusable theme sections — hero, countdown, features, testimonials, FAQ, comparison and CTA — with no theme code required.</description>
+    </item>
+    <item>
+      <title>Platform, loader, OAuth and billing</title>
+      <link>https://growthify-docs.aoneahsan.com/modules/platform/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/platform/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The Growthify foundation — Shopify OAuth and sessions, App Subscriptions billing, GDPR and lifecycle webhooks, entitlements, and the lazy storefront loader.</description>
+    </item>
+    <item>
+      <title>Shopify popups and lead capture</title>
+      <link>https://growthify-docs.aoneahsan.com/modules/popups/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/popups/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Growthify popups cover email capture, spin-to-win, exit intent and announcement bars, with a field builder, targeting rules and frequency capping.</description>
+    </item>
+    <item>
+      <title>Shopify product reviews and moderation</title>
+      <link>https://growthify-docs.aoneahsan.com/modules/reviews/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/reviews/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Growthify product reviews cover star ratings, a moderation queue, merchant replies, verified-purchase badges and carousel, grid or full-page display.</description>
+    </item>
+    <item>
+      <title>Product sourcing and supplier sync</title>
+      <link>https://growthify-docs.aoneahsan.com/modules/sourcing/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/sourcing/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Growthify sourcing brings supplier products into your catalogue and keeps them aligned on inventory and pricing, with honest limits on partnership-gated links.</description>
+    </item>
+    <item>
+      <title>Post-purchase and thank-you upsells</title>
+      <link>https://growthify-docs.aoneahsan.com/modules/upsells/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/upsells/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Growthify upsells add offers after the sale through Shopify checkout UI extensions, on the thank-you and order-status pages, without risking the original order.</description>
+    </item>
+    <item>
+      <title>Shopify wishlist and save for later</title>
+      <link>https://growthify-docs.aoneahsan.com/modules/wishlist/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/wishlist/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Growthify wishlists let shoppers save products for later, share a list, and revisit recently viewed items, with demand readable per product via the API.</description>
+    </item>
+    <item>
+      <title>App embed: window.gfConfig and loader</title>
+      <link>https://growthify-docs.aoneahsan.com/storefront/app-embed/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/storefront/app-embed/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The Growthify Embed injects window.gfConfig and boots the storefront loader, giving every theme block a base URL, a shop identity and a module runtime.</description>
+    </item>
+    <item>
+      <title>Shopify App Proxy routing for Growthify</title>
+      <link>https://growthify-docs.aoneahsan.com/storefront/app-proxy/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/storefront/app-proxy/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How Growthify storefront blocks reach the backend through the Shopify App Proxy at /apps/growthify, and which guards run before any data is read.</description>
+    </item>
+    <item>
+      <title>72 Shopify theme blocks, by target</title>
+      <link>https://growthify-docs.aoneahsan.com/storefront/theme-blocks/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/storefront/theme-blocks/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Growthify ships 72 Liquid app blocks for Shopify themes: five body embeds, one head embed and 66 section blocks, each grouped by where it renders.</description>
+    </item>
+    <item>
+      <title>Moving to Growthify from another app</title>
       <link>https://growthify-docs.aoneahsan.com/compare/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>What moving to Growthify from 14 other Shopify apps would involve, with each app's listed prices and features, checked November 7, 2026.</description>
+      <description>What moving to Growthify from 14 other Shopify apps would involve, with each app's listed prices and features on its own page, checked November 7, 2026.</description>
     </item>
     <item>
-      <title>Moving from Frequently Bought Together to Growthify</title>
+      <title>Frequently Bought Together to Growthify</title>
       <link>https://growthify-docs.aoneahsan.com/compare/frequently-bought-together/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/frequently-bought-together/</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>What moving from Frequently Bought Together to Growthify would involve today, with Frequently Bought Together's plan prices and listed features, checked December 20, 2026.</description>
+      <description>What moving from Frequently Bought Together to Growthify would involve today, with its plan prices and listed features, checked December 20, 2026.</description>
     </item>
     <item>
       <title>Moving from Growave to Growthify</title>
       <link>https://growthify-docs.aoneahsan.com/compare/growave/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/growave/</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>What moving from Growave to Growthify would involve today, with Growave's plan prices and stated features, checked December 20, 2026.</description>
+      <description>What moving from Growave to Growthify would involve today: Growave's plan prices, and its stated features set beside Growthify's, checked December 20, 2026.</description>
     </item>
     <item>
       <title>Moving from Judge.me to Growthify</title>
       <link>https://growthify-docs.aoneahsan.com/compare/judgeme/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/judgeme/</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>What moving from Judge.me to Growthify would involve today, with Judge.me's plan prices and listed features, checked December 20, 2026.</description>
+      <description>What moving from Judge.me to Growthify would involve today: Judge.me's plan prices, and its listed features set beside Growthify's, checked December 20, 2026.</description>
     </item>
     <item>
       <title>Moving from Klaviyo to Growthify</title>
       <link>https://growthify-docs.aoneahsan.com/compare/klaviyo/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/klaviyo/</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>What moving from Klaviyo to Growthify would involve today, with Klaviyo's plan prices and listed features, checked December 20, 2026.</description>
+      <description>What moving from Klaviyo to Growthify would involve today: Klaviyo's plan prices, and its listed features set beside Growthify's, checked December 20, 2026.</description>
     </item>
     <item>
       <title>Moving from Loox to Growthify</title>
       <link>https://growthify-docs.aoneahsan.com/compare/loox/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/loox/</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>What moving from Loox to Growthify would involve today, with Loox's plan prices and listed features, checked December 20, 2026.</description>
+      <description>What moving from Loox to Growthify would involve today: Loox's plan prices, and its listed features set beside Growthify's, checked December 20, 2026.</description>
     </item>
     <item>
       <title>Moving from Omnisend to Growthify</title>
       <link>https://growthify-docs.aoneahsan.com/compare/omnisend/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/omnisend/</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>What moving from Omnisend to Growthify would involve today, with Omnisend's plan prices and listed features, checked December 20, 2026.</description>
+      <description>What moving from Omnisend to Growthify would involve today: Omnisend's plan prices, and its listed features set beside Growthify's, checked December 20, 2026.</description>
     </item>
     <item>
       <title>Moving from PageFly to Growthify</title>
       <link>https://growthify-docs.aoneahsan.com/compare/pagefly/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/pagefly/</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>What moving from PageFly to Growthify would involve today, with PageFly's plan prices and listed features, checked December 20, 2026.</description>
+      <description>What moving from PageFly to Growthify would involve today: PageFly's plan prices, and its listed features set beside Growthify's, checked December 20, 2026.</description>
     </item>
     <item>
       <title>Moving from Rivo to Growthify</title>
       <link>https://growthify-docs.aoneahsan.com/compare/rivo/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/rivo/</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>What moving from Rivo to Growthify would involve today, with Rivo's plan prices and listed features, checked December 20, 2026.</description>
+      <description>What moving from Rivo to Growthify would involve today: Rivo's plan prices, and its listed features set beside Growthify's, checked December 20, 2026.</description>
     </item>
     <item>
       <title>Moving from Smile.io to Growthify</title>
       <link>https://growthify-docs.aoneahsan.com/compare/smile/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/smile/</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>What moving from Smile.io to Growthify would involve today, with Smile.io's plan prices and listed features, checked December 20, 2026.</description>
+      <description>What moving from Smile.io to Growthify would involve today: Smile.io's plan prices, and its listed features set beside Growthify's, checked December 20, 2026.</description>
     </item>
     <item>
       <title>Moving from Swym Wishlist Plus to Growthify</title>
       <link>https://growthify-docs.aoneahsan.com/compare/swym-wishlist-plus/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/swym-wishlist-plus/</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>What moving from Swym Wishlist Plus to Growthify would involve today, with Swym Wishlist Plus's plan prices and listed features, checked December 20, 2026.</description>
+      <description>What moving from Swym Wishlist Plus to Growthify would involve today: its plan prices, and its listed features beside Growthify's, checked December 20, 2026.</description>
     </item>
     <item>
       <title>Moving from Upsell.com to Growthify</title>
       <link>https://growthify-docs.aoneahsan.com/compare/upsell-com-reconvert/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/upsell-com-reconvert/</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>What moving from Upsell.com to Growthify would involve today, with Upsell.com's plan prices and listed features, checked December 20, 2026.</description>
+      <description>What moving from Upsell.com to Growthify would involve today: Upsell.com's plan prices, and its listed features beside Growthify's, checked December 20, 2026.</description>
     </item>
     <item>
       <title>Moving from Vitals to Growthify</title>
       <link>https://growthify-docs.aoneahsan.com/compare/vitals/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/vitals/</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>What moving from Vitals to Growthify would involve today, with Vitals's plan prices and listed features, checked December 20, 2026.</description>
+      <description>What moving from Vitals to Growthify would involve today: Vitals' plan prices, and its listed features set beside Growthify's, checked December 20, 2026.</description>
     </item>
     <item>
       <title>Moving from Wooview All in one to Growthify</title>
       <link>https://growthify-docs.aoneahsan.com/compare/wooview/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/wooview/</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>What moving from Wooview All in one to Growthify would involve today, with Wooview All in one's plan prices and listed features, checked November 7, 2026.</description>
+      <description>What moving from Wooview All in one to Growthify would involve today: its plan prices, and its listed features set beside Growthify's, checked November 7, 2026.</description>
     </item>
     <item>
-      <title>Moving from Yotpo Product Reviews to Growthify</title>
+      <title>Yotpo Product Reviews to Growthify</title>
       <link>https://growthify-docs.aoneahsan.com/compare/yotpo-reviews/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/yotpo-reviews/</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>What moving from Yotpo Product Reviews to Growthify would involve today, with Yotpo Product Reviews's plan prices and listed features, checked December 20, 2026.</description>
+      <description>What moving from Yotpo Product Reviews to Growthify would involve today: its plan prices, and its listed features beside Growthify's, checked December 20, 2026.</description>
     </item>
     <item>
-      <title>Merchant API v1</title>
-      <link>https://growthify-docs.aoneahsan.com/api/merchant-api-v1/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/api/merchant-api-v1/</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Growthify Merchant API v1 is a read-only REST interface. Authenticate with a saio_ bearer key, read your store, usage, reviews and wishlist demand.</description>
-    </item>
-    <item>
-      <title>Growthify Shopify webhooks — GDPR and lifecycle topics</title>
-      <link>https://growthify-docs.aoneahsan.com/api/webhooks/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/api/webhooks/</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The ten Shopify webhook topics Growthify subscribes to, what each handler writes, how GDPR erasure is logged, and why a failed erasure is retried.</description>
-    </item>
-    <item>
-      <title>Growthify for developers: keys, assistants and webhooks</title>
+      <title>Growthify for developers</title>
       <link>https://growthify-docs.aoneahsan.com/developers/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/developers/</guid>
       <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
       <description>Reach one store's Growthify settings, campaigns, offers, rules, reviews and reports from your own code, Claude or ChatGPT, webhooks or a calendar feed.</description>
     </item>
     <item>
-      <title>Growthify access keys: make, show, replace and remove</title>
+      <title>Access keys: make, show, replace, remove</title>
       <link>https://growthify-docs.aoneahsan.com/developers/access-keys/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/developers/access-keys/</guid>
       <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
       <description>A Growthify access key lets your own code read or change one store's data. Choose its reach and expiry, show it again safely, and move from Merchant API v1.</description>
     </item>
     <item>
-      <title>The Growthify API: addresses, examples and every resource</title>
+      <title>The Growthify API: every resource</title>
       <link>https://growthify-docs.aoneahsan.com/developers/api/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/developers/api/</guid>
       <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
       <description>Read and change one store's Growthify campaigns, offers, rules, reviews and reports over HTTPS with an access key: requests, answers, errors, pages and limits.</description>
     </item>
     <item>
-      <title>Connect Growthify to Claude, ChatGPT, Claude Code or Cursor</title>
+      <title>Growthify in Claude, ChatGPT and Cursor</title>
       <link>https://growthify-docs.aoneahsan.com/developers/assistants/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/developers/assistants/</guid>
       <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Give Claude, ChatGPT, Claude Code or Cursor one store's Growthify data through MCP: the address, the steps for each app, what it can do, and how deletes wait for you.</description>
+      <description>Give Claude, ChatGPT, Claude Code or Cursor one store's Growthify data through MCP: the address, the steps for each app, and how deletes wait for you.</description>
     </item>
     <item>
-      <title>Growthify campaign calendar feeds for Google and Apple</title>
+      <title>Campaign calendar feeds for Google, Apple</title>
       <link>https://growthify-docs.aoneahsan.com/developers/calendar-feeds/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/developers/calendar-feeds/</guid>
       <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Subscribe Google Calendar or Apple Calendar to a Growthify feed that shows when campaigns send and popups, bundles and offers start and end. No shopper is in it.</description>
+      <description>Subscribe Google Calendar or Apple Calendar to a Growthify feed showing when campaigns send and when popups, bundles and offers start and end. No shopper data.</description>
     </item>
     <item>
-      <title>Growthify developer changelog: API, assistants and webhooks</title>
+      <title>Growthify developer changelog</title>
       <link>https://growthify-docs.aoneahsan.com/developers/changelog/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/developers/changelog/</guid>
       <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <description>What changed for code, assistants and webhooks connected to Growthify, newest first, starting with the access keys, MCP, webhooks and two-step sign-in on 2026-11-21.</description>
-    </item>
-    <item>
-      <title>Two-step sign-in for the Growthify web dashboard, explained</title>
-      <link>https://growthify-docs.aoneahsan.com/developers/two-step-sign-in/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/developers/two-step-sign-in/</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Add six digits from an authenticator app after Google sign-in, keep ten recovery codes, remember a browser for 7 days, and what support checks if you lose both.</description>
-    </item>
-    <item>
-      <title>Growthify webhooks: events, payloads and signature checks</title>
-      <link>https://growthify-docs.aoneahsan.com/developers/webhooks/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/developers/webhooks/</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Growthify sends a short signed message to your server when a review arrives, a campaign sends or a COD order is confirmed. Every event, its payload, and checks.</description>
-    </item>
-    <item>
-      <title>Growthify privacy summary for Shopify app merchants</title>
-      <link>https://growthify-docs.aoneahsan.com/legal/privacy/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/legal/privacy/</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A documentation summary of what Growthify processes, where it is stored, how long it is kept, and how the three GDPR webhooks export and erase it.</description>
-    </item>
-    <item>
-      <title>Growthify terms of service — a summary for merchants</title>
-      <link>https://growthify-docs.aoneahsan.com/legal/terms/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/legal/terms/</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A documentation summary of the Growthify Terms of Service: billing and cancellation, acceptable use, BYOK responsibility and the liability cap on claims.</description>
-    </item>
-    <item>
-      <title>Growthify white-label licence: what we run under your name</title>
-      <link>https://growthify-docs.aoneahsan.com/white-label/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/white-label/</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-      <description>How a Growthify white-label licence works: the Shopify app, theme extension and merchant site we run under your name, what each group covers, and the buyout.</description>
-    </item>
-    <item>
-      <title>Setting up a white-label Growthify copy, step by step</title>
-      <link>https://growthify-docs.aoneahsan.com/white-label/setup/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/white-label/setup/</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The order a licensed Growthify copy goes live in: your Partner app, your domain, your name and colors, the deploy, the licence key, and your first merchant.</description>
-    </item>
-    <item>
-      <title>White-label updates and renewals for Growthify copies</title>
-      <link>https://growthify-docs.aoneahsan.com/white-label/updates/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/white-label/updates/</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <description>What counts as a Growthify update for a white-label copy, the six months every licence and buyout includes, and how a 3, 6 or 12-month renewal is counted.</description>
-    </item>
-    <item>
-      <title>Verifying a Growthify white-label licence by key or domain</title>
-      <link>https://growthify-docs.aoneahsan.com/white-label/verify/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/white-label/verify/</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <description>How to check that a Growthify copy is licensed: the licence key, the licence file each copy serves under /.well-known/, and what every verify answer means.</description>
-    </item>
-    <item>
-      <title>Shopify product reviews and moderation in Growthify</title>
-      <link>https://growthify-docs.aoneahsan.com/modules/reviews/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/reviews/</guid>
-      <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Growthify product reviews cover star ratings, a moderation queue, merchant replies, verified-purchase badges and carousel, grid or full-page display.</description>
-    </item>
-    <item>
-      <title>Growthify pricing — Free, Pro, Growth and Scale tiers</title>
-      <link>https://growthify-docs.aoneahsan.com/admin/billing-plans/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/admin/billing-plans/</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Growthify bills through Shopify App Subscriptions: Free at $0, Pro at $29, Growth at $79 and Scale at $199 a month, with a 14-day trial on every paid tier.</description>
-    </item>
-    <item>
-      <title>Entitlements — how Growthify gates modules by plan</title>
-      <link>https://growthify-docs.aoneahsan.com/admin/entitlements/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/admin/entitlements/</guid>
-      <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
-      <description>How Growthify gates its 16 modules at request time: a plan rank check, an active-subscription check, a per-shop entitlement row and a monthly usage ceiling.</description>
-    </item>
-    <item>
-      <title>Growthify admin feature screens for Shopify merchants</title>
-      <link>https://growthify-docs.aoneahsan.com/admin/features/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/admin/features/</guid>
-      <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
-      <description>The 50 Growthify feature screens in the embedded Shopify admin, grouped by SEO, marketing, merchandising, cart and pricing, and fulfilment and operations.</description>
-    </item>
-    <item>
-      <title>Growthify Storefront API — 55 app-proxy JSON endpoints</title>
-      <link>https://growthify-docs.aoneahsan.com/api/storefront-api/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/api/storefront-api/</guid>
-      <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
-      <description>The Growthify storefront endpoints served behind the Shopify App Proxy, the guards every one of them runs, and the response headers that report rate and usage.</description>
-    </item>
-    <item>
-      <title>Growthify architecture — surfaces, data flow and stack</title>
-      <link>https://growthify-docs.aoneahsan.com/getting-started/architecture/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/getting-started/architecture/</guid>
-      <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
-      <description>How the Growthify Remix backend, theme app extension, app proxy and web app fit together, and why one embed loads one loader on the storefront.</description>
-    </item>
-    <item>
-      <title>Introduction to Growthify for Shopify merchants</title>
-      <link>https://growthify-docs.aoneahsan.com/intro/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/intro/</guid>
-      <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Growthify is a growth and conversion suite for Shopify, delivered as one embedded app plus a theme extension. Learn what it includes and how it is built.</description>
-    </item>
-    <item>
-      <title>Growthify app embed — window.gfConfig and the loader</title>
-      <link>https://growthify-docs.aoneahsan.com/storefront/app-embed/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/storefront/app-embed/</guid>
-      <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
-      <description>The Growthify Embed injects window.gfConfig and boots the storefront loader, giving every theme block a base URL, a shop identity and a module runtime.</description>
-    </item>
-    <item>
-      <title>Shopify App Proxy routing for Growthify storefronts</title>
-      <link>https://growthify-docs.aoneahsan.com/storefront/app-proxy/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/storefront/app-proxy/</guid>
-      <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
-      <description>How Growthify storefront blocks reach the backend through the Shopify App Proxy at /apps/growthify, and which guards run before any data is read.</description>
-    </item>
-    <item>
-      <title>Growthify theme blocks — 72 Shopify app blocks by target</title>
-      <link>https://growthify-docs.aoneahsan.com/storefront/theme-blocks/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/storefront/theme-blocks/</guid>
-      <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Growthify ships 72 Liquid app blocks for Shopify themes: five body embeds, one head embed and 66 section blocks, each grouped by where it renders.</description>
-    </item>
-    <item>
-      <title>Configure Growthify — embed settings and app proxy</title>
-      <link>https://growthify-docs.aoneahsan.com/getting-started/configuration/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/getting-started/configuration/</guid>
-      <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Growthify app-embed settings, the Shopify app proxy prefix and subpath, and the environment contract the Remix backend validates at boot.</description>
-    </item>
-    <item>
-      <title>Install Growthify and enable the storefront embed</title>
-      <link>https://growthify-docs.aoneahsan.com/getting-started/installation/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/getting-started/installation/</guid>
-      <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
-      <description>How to install Growthify on a Shopify store, enable the required Growthify Embed app embed, add theme blocks, and verify the install actually works.</description>
-    </item>
-    <item>
-      <title>Shopify analytics and reports inside Growthify admin</title>
-      <link>https://growthify-docs.aoneahsan.com/modules/analytics-reports/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/analytics-reports/</guid>
-      <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Growthify analytics covers usage meters, module funnels, period filtering and daily trends, with a report engine and error tracking underneath.</description>
-    </item>
-    <item>
-      <title>Shopify bundles and quantity break discounts in Growthify</title>
-      <link>https://growthify-docs.aoneahsan.com/modules/bundles/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/bundles/</guid>
-      <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Growthify bundles cover quantity breaks, BOGO and mix-and-match, applied at checkout through Shopify Functions rather than fragile cart scripts.</description>
-    </item>
-    <item>
-      <title>Shopify cart drawer and cart upsells in Growthify</title>
-      <link>https://growthify-docs.aoneahsan.com/modules/cart/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/cart/</guid>
-      <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Growthify turns the cart into a conversion surface with a slide-out drawer, free-shipping progress, cross-sell, add-ons, gift messages and a terms checkbox.</description>
-    </item>
-    <item>
-      <title>GDPR cookie consent banner for Shopify — Growthify</title>
-      <link>https://growthify-docs.aoneahsan.com/modules/consent/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/consent/</guid>
-      <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Growthify cookie consent gives you a configurable banner, category toggles, script blocking until consent, region rules, language packs and an audit log.</description>
-    </item>
-    <item>
-      <title>OTP verification and cash on delivery for Shopify</title>
-      <link>https://growthify-docs.aoneahsan.com/modules/otp-cod/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/otp-cod/</guid>
-      <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Growthify OTP/COD reduces fake cash-on-delivery orders with phone verification, rate-limited codes, attempt caps and auto-cancel for unverified orders.</description>
-    </item>
-    <item>
-      <title>Growthify modules overview — the full capability map</title>
-      <link>https://growthify-docs.aoneahsan.com/modules/overview/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/overview/</guid>
-      <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
-      <description>The 16 entitlement modules and 15 numbered module specs that make up Growthify, how they differ, and how each one reaches the storefront or admin.</description>
-    </item>
-    <item>
-      <title>Shopify landing page builder sections in Growthify</title>
-      <link>https://growthify-docs.aoneahsan.com/modules/page-builder/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/modules/page-builder/</guid>
-      <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Growthify builds landing pages from reusable theme sections — hero, countdown, features, testimonials, FAQ, comparison and CTA — with no theme code required.</description>
+      <description>What changed for code, assistants and webhooks connected to Growthify, newest first, from the access keys, MCP, webhooks and two-step sign-in on 2026-11-21.</description>
     </item>
   </channel>
 </rss>

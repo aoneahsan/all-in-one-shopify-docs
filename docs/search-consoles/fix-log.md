@@ -76,3 +76,10 @@ curl -s -o /dev/null -w '%{http_code}\n' https://growthify-docs.aoneahsan.com/de
 curl -s https://growthify-docs.aoneahsan.com/ | grep -c 'application/rss+xml'
 curl -s https://growthify-docs.aoneahsan.com/ | grep -o '"@id":"https://aoneahsan.com/#person"' | head -1
 ```
+
+### 2026-12-21 · seo-submit · docs
+
+- IndexNow: 61 addresses, 200
+- Google sitemap: sc-domain:aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)

@@ -1,0 +1,12 @@
+/* Docs home long-form guide (2026-12-21): the same reading column as the home body, Infima tokens only. */
+.steps { padding-inline-start: 1.4rem; display: grid; gap: .75rem; }
+.steps li { padding-inline-start: .25rem; }
+.more { margin-top: -.25rem; }
+.more a { font-weight: 600; }
+.scroll { overflow-x: auto; margin-bottom: 1rem; }
+.scroll table { display: table; width: 100%; min-width: 34rem; }
+.inline { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; list-style: none; padding: 0; }
+.inline a { min-height: 2.75rem; display: inline-flex; align-items: center; }
+.map { margin: 0; display: grid; gap: .9rem; }
+.map dt { font-weight: 600; }
+.map dd { margin: .15rem 0 0; color: var(--ifm-color-emphasis-800); }

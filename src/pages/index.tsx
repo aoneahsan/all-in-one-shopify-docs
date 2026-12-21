@@ -16,6 +16,7 @@ import {
   START_HERE,
   type GuideLink,
 } from '@site/src/data/homeContent';
+import HomeGuide from '@site/src/components/HomeGuide';
 import styles from './index.module.css';
 
 const longDate = (day: string): string =>
@@ -126,10 +127,12 @@ export default function Home(): ReactNode {
 
         <section aria-labelledby="popular">
           <Heading as="h2" id="popular">
-            Guides people open most
+            Guides by topic
           </Heading>
           <GuideList guides={POPULAR_GUIDES} />
         </section>
+
+        <HomeGuide />
 
         <section aria-labelledby="faq">
           <Heading as="h2" id="faq">

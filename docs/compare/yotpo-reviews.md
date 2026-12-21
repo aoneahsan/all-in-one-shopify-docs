@@ -1,9 +1,9 @@
 ---
 id: yotpo-reviews
-title: Moving from Yotpo Product Reviews to Growthify
+title: "Yotpo Product Reviews to Growthify"
 sidebar_label: Yotpo Product Reviews
 slug: /compare/yotpo-reviews
-description: "What moving from Yotpo Product Reviews to Growthify would involve today, with Yotpo Product Reviews's plan prices and listed features, checked December 20, 2026."
+description: "What moving from Yotpo Product Reviews to Growthify would involve today: its plan prices, and its listed features beside Growthify's, checked December 20, 2026."
 keywords: [yotpo product reviews alternative, moving from yotpo product reviews, growthify, shopify app comparison]
 last_update:
   date: 2026-12-20

@@ -1,70 +1,11 @@
 ---
 id: terms
-title: "Growthify terms of service — a summary for merchants"
+title: "Growthify terms of service, summarised"
 sidebar_label: Terms
 sidebar_position: 2
 description: "A documentation summary of the Growthify Terms of Service: billing and cancellation, acceptable use, BYOK responsibility and the liability cap on claims."
 keywords: [growthify terms, shopify app terms of service, billing and cancellation, acceptable use policy, byok responsibility, limitation of liability]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'How do I cancel Growthify, and when does access end?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Cancel from Growthify\'s billing page any time, and your plan runs to the end of the period you paid for. Uninstalling terminates the agreement and removes the app at once.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What uptime do the Growthify Terms commit to?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'A target of 99.9 percent measured monthly, with maintenance windows announced at least 24 hours in advance through the channel the Terms name.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Who is responsible for consent when I send marketing through Growthify?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'You are. The Terms require the merchant to obtain proper customer consent before collecting emails or phone numbers, and to comply with CAN-SPAM for email and TCPA for SMS.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does Growthify guarantee results from its SEO or forecasting features?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No, and the Terms say so in four specific places: SEO results are not guaranteed, sales forecasts are estimates, tax and shipping figures are the merchant responsibility to verify, and age verification is not a substitute for legal compliance.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What is the limit on Growthify liability?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The Terms cap maximum liability at the fees paid in the previous 12 months, and exclude liability for problems caused by third-party services a merchant connects with their own credentials.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I copy or reuse the Growthify source?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. The product is proprietary and all rights are reserved. The Terms prohibit copying, modifying and reverse engineering the app, and the application source repository is not public.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Terms (summary)
 

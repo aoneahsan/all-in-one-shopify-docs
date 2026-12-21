@@ -1,70 +1,11 @@
 ---
 id: configuration
-title: Configure Growthify — embed settings and app proxy
+title: "Configure the embed and app proxy"
 sidebar_label: Configuration
 sidebar_position: 3
-description: Growthify app-embed settings, the Shopify app proxy prefix and subpath, and the environment contract the Remix backend validates at boot.
+description: "The Growthify app-embed settings, the Shopify app proxy prefix and subpath, and the environment contract that the Remix backend validates when it boots."
 keywords: [growthify configuration, app proxy prefix, shopify env vars, session secret, gdpr pepper, theme editor settings, database url]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'What is the difference between the app proxy prefix and subpath?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Prefix is the first path segment and Shopify accepts only a, apps, community or tools. Subpath is the second segment and is the app specific name. For Growthify the prefix is apps and the subpath is growthify, producing /apps/growthify.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Where do I configure module behaviour?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'In the Growthify admin, not the Theme Editor. The app embed carries only two settings, the proxy prefix and a debug logging toggle. Popup triggers, review display, cart copy and consent regions all live in the admin.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Are messaging provider credentials environment variables?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Merchants enter provider credentials in the admin and they are stored encrypted at rest, decrypted only at send time. They are per shop values, so they could not be environment variables even in principle.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Why are there two database connection strings?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Normal application traffic goes through the transaction pooler, which suits many short lived queries. Migrations need the session pooler because they rely on session level state the transaction pooler does not preserve.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What happens if the app proxy prefix is wrong?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Every storefront call returns 404. Blocks render their markup and then silently fail, because the URL they build from window.gfConfig.appUrl does not match the proxy Shopify actually forwards.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does the backend refuse to start if it is misconfigured?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes, deliberately. In production the app validates its required variables and refuses to boot against a placeholder or loopback application URL, so a misconfigured deploy fails loudly at startup rather than serving broken OAuth.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Configuration
 

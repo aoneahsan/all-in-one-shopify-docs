@@ -3,7 +3,7 @@ id: smile
 title: Moving from Smile.io to Growthify
 sidebar_label: Smile.io
 slug: /compare/smile
-description: "What moving from Smile.io to Growthify would involve today, with Smile.io's plan prices and listed features, checked December 20, 2026."
+description: "What moving from Smile.io to Growthify would involve today: Smile.io's plan prices, and its listed features set beside Growthify's, checked December 20, 2026."
 keywords: [smile.io alternative, moving from smile.io, growthify, shopify app comparison]
 last_update:
   date: 2026-12-20

@@ -1,78 +1,11 @@
 ---
 id: privacy
-title: "Growthify privacy summary for Shopify app merchants"
+title: "Growthify privacy summary for merchants"
 sidebar_label: Privacy
 sidebar_position: 1
 description: "A documentation summary of what Growthify processes, where it is stored, how long it is kept, and how the three GDPR webhooks export and erase it."
 keywords: [growthify privacy, shopify app privacy, protected customer data, gdpr data processor, data retention, byok data flow]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Is Growthify a data controller or a data processor?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'A processor. The merchant is the controller of their store and customer data; Growthify processes it to provide the features the merchant has enabled.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does Growthify store my customers personal data?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes, where the features you enable collect it: popup and SMS subscribers, review authors, stock alert requests, loyalty members, contact form messages and similar. Which models and columns hold buyer data is declared in a registry inside the app, and a build check fails if a new column of that kind is not classified.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What does Growthify explicitly not collect?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Payment card details, government identifiers, biometric data and precise geolocation. The published policy also states that Growthify does not sell data or share it with third parties for their own marketing.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How long is data kept after I uninstall?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Processing stops at uninstall. Shopify sends the shop/redact webhook about 48 hours later and the handler deletes the shop record and everything keyed to it. The published policy states an outer commitment of deletion within 30 days of uninstallation.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Where do the credentials I enter for email and SMS go?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'They are encrypted with AES-256 before being stored, with a fresh initialisation vector per value, and decrypted only when a send is performed.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What happens to data when I use a bring-your-own-key feature?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'It goes to the provider you configured, under that provider terms. The published policy is explicit that you are responsible for checking a provider you choose meets your requirements.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does the age verification feature store dates of birth?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. The published policy states that the age verification feature helps a merchant comply with age restrictions and does not collect or store birthdates.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Privacy (summary)
 

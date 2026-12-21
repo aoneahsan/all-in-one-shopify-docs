@@ -8,7 +8,7 @@
 import { APP_URL } from './publisher';
 
 /** The day these words last changed. */
-export const HOME_UPDATED = '2026-12-18';
+export const HOME_UPDATED = '2026-12-21';
 
 export const HOME_TITLE = 'Install, modules and APIs for Shopify';
 export const HOME_DESCRIPTION =

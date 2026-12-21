@@ -1,78 +1,11 @@
 ---
 id: storefront-api
-title: "Growthify Storefront API — 55 app-proxy JSON endpoints"
+title: "Storefront API: 55 app-proxy endpoints"
 sidebar_label: Storefront API
 sidebar_position: 1
 description: "The Growthify storefront endpoints served behind the Shopify App Proxy, the guards every one of them runs, and the response headers that report rate and usage."
 keywords: [growthify storefront api, app proxy endpoints, shopify storefront api routes, storefront rate limit headers, usage limit 429, row cap]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Can I call the Growthify storefront endpoints from outside a storefront?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'They are not built for that. They exist to serve Growthify theme blocks through the Shopify app proxy, they grant no CORS and they carry no versioning promise. To read your own store data from your own systems, use Merchant API v1 with a bearer key.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Why are some storefront endpoints not under the /api/storefront path?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'History rather than design. Fifty-five endpoints sit under /api/storefront and another 53 sit under sibling paths such as /api/reviews and /api/wishlist. All of them run the same guard wrapper, so the path prefix tells you nothing about how protected a route is.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Are the storefront write endpoints rate-limited?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes, and more tightly than reads. The default budget is 60 requests per minute keyed on route, shop and client IP; submission endpoints set their own lower ceilings, such as 10 per minute.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How much data can one storefront request return?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'List reads are capped at 100 rows regardless of what a caller asks for, and every response is assembled from an explicit field list rather than a whole database row.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What does a usage limit look like on the wire?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'HTTP 429 with a usage_limit_exceeded body naming the module and event type, the current count, the limit and an upgrade path, plus X-Usage-Limit-Exceeded, X-Usage-Current and X-Usage-Limit headers. At 80 percent of the allowance a successful response carries X-Usage-Warning instead.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does a storefront endpoint work if the module is switched off?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Every endpoint declares the module it belongs to, and a module the shop plan does not include has a zero allowance, so the call is refused rather than answered with empty data.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I POST a large payload to a storefront endpoint?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Up to 32 KB. Storefront payloads are a handful of ids and short strings, so anything larger is refused with a payload-too-large response before it is parsed.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Storefront API
 

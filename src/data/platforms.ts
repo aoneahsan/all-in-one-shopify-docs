@@ -25,7 +25,8 @@ export const PLATFORMS: readonly Platform[] = [
 
 export const APPS_PAGE = {
   title: 'Get Growthify',
-  description: 'Every place Growthify is released: the website and these docs.',
+  description:
+    'Every place Growthify is released: the website, with the modules, plans and your account, and these docs, which cover setup, theme blocks and the API.',
   lead: 'Read about Growthify on the website, and keep these docs a tab away while you set up your store.',
 } as const;
 

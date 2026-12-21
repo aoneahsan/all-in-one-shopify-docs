@@ -1,70 +1,11 @@
 ---
 id: reviews
-title: Shopify product reviews and moderation in Growthify
+title: "Shopify product reviews and moderation"
 sidebar_label: Reviews
 sidebar_position: 4
 description: Growthify product reviews cover star ratings, a moderation queue, merchant replies, verified-purchase badges and carousel, grid or full-page display.
 keywords: [shopify product reviews, star ratings, review moderation, verified purchase badge, reviews carousel, merchant replies, helpful votes]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Are reviews moderated before they appear?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes by default. New submissions enter a pending queue and appear only once approved. Auto-approve is available if you would rather publish immediately and moderate afterwards.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What does the verified purchase badge actually verify?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'That the review is linked to a real order for that product in your store. The link is held server side; the order id is never exposed through the public API or the storefront markup.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I reply to a review?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes. Merchant replies are written from the admin and render beneath the review they answer, with their own timestamp.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Do reviews help SEO?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Review text is server-rendered in the block markup, so it is crawlable rather than hidden behind JavaScript. Whether that produces rich results depends on the structured data your theme and the SEO module emit, and on the search engine.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How many reviews can I store?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: '100 on Free, 1,000 on Pro, 5,000 on Growth and unlimited on Scale. The ceiling applies to stored reviews for the shop and is enforced server side.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can shoppers submit photos or videos with a review?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Not currently. Photo and video reviews are on the module roadmap and are not shipped. The current module covers text reviews with ratings, titles, replies and helpful votes.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Reviews
 

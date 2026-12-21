@@ -3,7 +3,7 @@ id: vitals
 title: Moving from Vitals to Growthify
 sidebar_label: Vitals
 slug: /compare/vitals
-description: "What moving from Vitals to Growthify would involve today, with Vitals's plan prices and listed features, checked December 20, 2026."
+description: "What moving from Vitals to Growthify would involve today: Vitals' plan prices, and its listed features set beside Growthify's, checked December 20, 2026."
 keywords: [vitals alternative, moving from vitals, growthify, shopify app comparison]
 last_update:
   date: 2026-12-20

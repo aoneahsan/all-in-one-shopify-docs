@@ -1,86 +1,11 @@
 ---
 id: billing-plans
-title: "Growthify pricing — Free, Pro, Growth and Scale tiers"
+title: "Growthify plans: Free, Pro, Growth, Scale"
 sidebar_label: Billing plans
 sidebar_position: 2
 description: "Growthify bills through Shopify App Subscriptions: Free at $0, Pro at $29, Growth at $79 and Scale at $199 a month, with a 14-day trial on every paid tier."
 keywords: [growthify pricing, shopify app subscriptions, app billing tiers, 14 day trial, plan limits, unlimited plan sentinel]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Is there a free Growthify plan?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes. Free costs nothing and includes seven of the sixteen modules, one active popup, 100 stored reviews, 500 wishlist items, three bundles and a 10,000 monthly view allowance per metered module. Paid tiers raise those numbers and unlock the rest.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Do I give Growthify my card details?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Billing runs entirely through Shopify App Subscriptions, so a charge appears on your Shopify invoice and Growthify never sees or stores payment details. There are no licence keys and no separate checkout.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How long is the Growthify trial?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Fourteen days on Pro, Growth and Scale. Free has no trial because there is nothing to trial, and it does not expire.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I cancel Growthify at any time?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes, from Growthify\'s billing page, any time. Your plan runs to the end of the period you paid for. Your data is not deleted by a downgrade.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What does BYOK mean on the Growthify plans?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Bring your own key. AI runs on Growthify\'s free AI credit on every plan. Your own OpenAI or Anthropic key is optional; its AI requests aren\'t counted. The same idea covers email, SMS, and social features. Provider costs stay yours.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does Growthify charge for going over a plan limit?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. There is no usage-based billing and no overage. A metered action over the allowance is refused for the rest of the calendar month rather than charged for.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Is Scale unlimited on everything?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Scale is unlimited on popups, storefront views, reviews, wishlist items, and bundles. It adds multi-store. On Growthify\'s free AI credit, Scale covers 50,000 AI requests a month.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Is annual billing available?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Not currently. Every paid tier is defined on a 30-day interval in the plan registry, so the only billing period Growthify offers is monthly.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Billing plans
 

@@ -21,7 +21,7 @@ export default function FeedPage({ data }: Props): ReactNode {
   return (
     <Layout
       title="What changed in the docs"
-      description="Every Growthify docs page, newest change first, with the day its words last changed. Follow the same list in a feed reader with feed.xml."
+      description="Every Growthify docs page, newest change first, with the day its words last changed. Follow the same list in any feed reader by subscribing to feed.xml."
     >
       <main className="container margin-vert--lg">
         <h1>What changed in the docs</h1>

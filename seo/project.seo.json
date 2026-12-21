@@ -1,0 +1,136 @@
+{
+  "id": "growthify",
+  "name": "Growthify",
+  "alternateNames": [],
+  "kind": "product",
+  "tagline": "One Shopify app in place of five",
+  "definition": "Popups, reviews, wishlists, bundles, a cart drawer, and cookie consent, as modules in one app for Shopify store owners.",
+  "description": "Growthify is one Shopify app with 16 modules for popups, reviews, wishlists, bundles, a cart drawer and consent. Free plan; paid plans from $29 a month.",
+  "primaryKeyword": "shopify app",
+  "secondaryKeywords": [
+    "shopify popups",
+    "shopify product reviews",
+    "shopify bundles",
+    "shopify cookie consent",
+    "shopify wishlist"
+  ],
+  "audience": "Shopify store owners who want popups, reviews, wishlists, bundles, a cart drawer and cookie consent from one app on one Shopify bill.",
+  "category": "BusinessApplication",
+  "platforms": ["Web (Shopify admin and Online Store 2.0 themes)"],
+  "pages": {
+    "pricing": "/pricing",
+    "about": "/about",
+    "ecosystem": "/ecosystem",
+    "changelog": "/feed",
+    "compare": "/compare"
+  },
+  "pricing": [
+    {
+      "name": "Free",
+      "price": 0,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "1 popup, 10,000 storefront views and 100 reviews a month"
+    },
+    {
+      "name": "Pro",
+      "price": 29,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "unlimited popups, 100,000 storefront views and 1,000 reviews a month; 14-day trial, billed by Shopify"
+    },
+    {
+      "name": "Growth",
+      "price": 79,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "500,000 storefront views, 5,000 reviews and team roles; 14-day trial, billed by Shopify"
+    },
+    {
+      "name": "Scale",
+      "price": 199,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "unlimited views and reviews, team roles and multi-store; 14-day trial, billed by Shopify"
+    }
+  ],
+  "releaseDate": "2026-08-19",
+  "version": "",
+  "themeColor": "#0d74ce",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": ["https://github.com/aoneahsan", "https://www.linkedin.com/in/aoneahsan"]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/assets/icon/icon-512.png",
+    "og": "/branding/og-default.png",
+    "screenshots": ["/pwa/screen-wide.png", "/pwa/screen-narrow.png"]
+  },
+  "alternatives": [
+    {
+      "name": "Vitals",
+      "comparePath": "/compare/vitals",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Judge.me",
+      "comparePath": "/compare/judgeme",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Klaviyo",
+      "comparePath": "/compare/klaviyo",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Growave",
+      "comparePath": "/compare/growave",
+      "factsCheckedOn": "2026-12-20"
+    }
+  ],
+  "facts": [
+    {
+      "label": "Price",
+      "value": "Free plan; paid plans $29, $79 and $199 a month, billed by Shopify",
+      "source": "/pricing",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "label": "Modules",
+      "value": "16, in one subscription",
+      "source": "/features",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "label": "Availability",
+      "value": "Not on the Shopify App Store yet; waitlist open",
+      "source": "/",
+      "checkedOn": "2026-12-21"
+    }
+  ],
+  "related": [],
+  "retired": [],
+  "privatePaths": ["/dashboard", "/login", "/code-access", "/express-request/thank-you"],
+  "locales": ["en"],
+  "socials": [],
+  "sites": {
+    "product": {
+      "origin": "https://growthify.aoneahsan.com",
+      "indexNowKey": "1b936d6a6c60b71f6e229bb35110f9ac",
+      "touchIcon": "/assets/icon/apple-touch-icon.png"
+    },
+    "docs": {
+      "origin": "https://growthify-docs.aoneahsan.com",
+      "indexNowKey": "291da0e632ddd61ac824fbd3f6da1a9c",
+      "touchIcon": "/img/apple-touch-icon.png",
+      "ecosystem": "/ecosystem/"
+    }
+  },
+  "lastReviewed": "2026-12-21"
+}

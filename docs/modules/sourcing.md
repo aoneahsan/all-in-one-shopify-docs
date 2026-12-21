@@ -1,70 +1,11 @@
 ---
 id: sourcing
-title: Product sourcing and supplier sync for Shopify stores
+title: "Product sourcing and supplier sync"
 sidebar_label: Sourcing
 sidebar_position: 13
 description: Growthify sourcing brings supplier products into your catalogue and keeps them aligned on inventory and pricing, with honest limits on partnership-gated links.
 keywords: [shopify product sourcing, supplier sync, dropshipping catalog, faire integration, inventory sync, supplier pricing, catalog import]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Which suppliers can I connect?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'A generic supplier sync path plus a Faire integration. Faire order sync and a Syncee integration both require partnership agreements that are not in place, so treat those specific links as unavailable rather than merely unconfigured.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does sourcing fulfil orders automatically?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Sourcing manages catalogue and synchronisation. Fulfilment still flows through your normal Shopify process, with order forwarding where you have configured it.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What exactly stays in sync?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Inventory levels and pricing for products you sourced, so a supplier going out of stock does not leave you selling something you cannot ship. Sync covers the fields the connected supplier exposes.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Which plan includes sourcing?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Sourcing relates to the fulfillment module, which requires Pro or higher, and to B2B and wholesale capabilities that require Growth. Check the entitlement your specific workflow touches rather than assuming one tier covers all of it.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I import a supplier catalogue from a spreadsheet?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The import and export feature screen is the surface for bulk catalogue movement. The sourcing module itself is about connected supplier relationships rather than one off file imports.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What happens if a supplier changes a price?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Sync updates the sourced product according to how you configured it. Your retail pricing strategy is yours to set; the module aligns the supplier side rather than deciding what you charge.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Sourcing
 

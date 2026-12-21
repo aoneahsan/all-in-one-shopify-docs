@@ -1,70 +1,11 @@
 ---
 id: analytics-reports
-title: Shopify analytics and reports inside Growthify admin
+title: "Shopify analytics and reports module"
 sidebar_label: Analytics & Reports
 sidebar_position: 10
 description: Growthify analytics covers usage meters, module funnels, period filtering and daily trends, with a report engine and error tracking underneath.
 keywords: [shopify analytics, usage meters, module funnels, conversion rates, report engine, error rate tracking, sales forecasting, cohort analysis]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Where does Growthify analytics data come from?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'From your own store activity: order and product webhooks, plus storefront events the modules record. It is computed in your app database rather than assembled from a third-party dataset.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Is my analytics data shared with anyone?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Analytics are computed in the app database. Optional error reporting sees error metadata only, never customer analytics, and it is off entirely when no key is configured.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What is actually built in the analytics dashboard today?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Usage meters, module funnels with conversion rates, period filtering across 24 hours, 7, 30 and 90 days, daily trend visualisation, per module event counts and error rate tracking. Profit and loss and product performance are partial, and the report builder is not built.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I export a report?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Export belongs to the reports module, which is specified but not yet built. What you can do today is read metered usage counters programmatically through the Merchant API usage endpoint.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Which plan includes advanced reports?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The reports module requires Growth or higher and is off by default. Usage meters and module analytics in the admin are part of the platform rather than that gated module.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does Growthify replace Shopify Analytics?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. It measures what Growthify modules do — popup views, review submissions, wishlist saves, module funnels and error rates. Shopify remains the authority on orders, sessions and store wide revenue.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Analytics & Reports
 

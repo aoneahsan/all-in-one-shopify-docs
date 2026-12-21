@@ -3,7 +3,7 @@ id: judgeme
 title: Moving from Judge.me to Growthify
 sidebar_label: Judge.me
 slug: /compare/judgeme
-description: "What moving from Judge.me to Growthify would involve today, with Judge.me's plan prices and listed features, checked December 20, 2026."
+description: "What moving from Judge.me to Growthify would involve today: Judge.me's plan prices, and its listed features set beside Growthify's, checked December 20, 2026."
 keywords: [judge.me alternative, moving from judge.me, growthify, shopify app comparison]
 last_update:
   date: 2026-12-20

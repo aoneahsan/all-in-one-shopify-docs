@@ -1,6 +1,6 @@
 # Growthify Docs — project guidance (CLAUDE.md = AGENTS.md, byte-identical)
 
-**Last Updated:** 2026-11-21
+**Last Updated:** 2026-12-21
 
 <!-- fleet:node-26-13-1 v1 --> Node 26.13.1 LTS (.nvmrc), packages latest — 2026-11-16
 
@@ -21,7 +21,7 @@ Public documentation site for **Growthify** (the `all-in-one-shopify` Shopify ap
 ## Commands
 ```bash
 yarn install
-yarn build       # static build into ./build (the verify gate AND the link checker)
+yarn build       # static build into ./build, then seo/finish.mjs and the seo contract (the verify gate AND the link checker)
 yarn typecheck   # tsc --noEmit
 yarn serve       # serve the built output
 ```
@@ -33,10 +33,10 @@ yarn serve       # serve the built output
 - Logo/favicon/social card in `static/img/` derived from the app's icon SVG master.
 
 ## Content floor (keep intact)
-- Every page carries front matter with a distinct `title` (50–60 chars) and `description` (140–160 chars), plus `keywords`. A page without them is unsearchable.
+- Every page carries front matter with a distinct `title` (at most 43 chars, so the served `<title>` with ` | Growthify Docs` stays within 60; the short sidebar name lives in `sidebar_label`) and `description` (140–160 chars), plus `keywords`. A page without them is unsearchable.
 - Per-page structure: definition-first opening sentence → who it is for → how it works → limits ("what it does not do") → FAQ (5–8 question headings) → related pages.
 - **≥1000 unique words per page, no shared boilerplate between pages.**
-- `FAQPage` JSON-LD on every page carrying an FAQ, declared through an MDX `<head>` block with `JSON.stringify`. Verify it survived into `build/<route>.html`, not just that the build was green.
+- `FAQPage` JSON-LD on every page carrying an FAQ is written by the last build step, `seo/finish.mjs`, from the visible `## FAQ` questions and answers, so the two can never differ. Never hand-write a page's FAQPage in an MDX `<head>` block (they drifted from the visible questions, 2026-12-21). Verify it in `build/<route>/index.html`.
 - `static/robots.txt` — AI-bot allowlist (GPTBot/ClaudeBot/PerplexityBot/Google-Extended/Bingbot/CCBot/Applebot…) + `Sitemap:`.
 - Docusaurus emits `sitemap.xml` on build. `static/llms.txt` per llmstxt.org. Site-wide JSON-LD (WebSite + Organization + SoftwareApplication) in `docusaurus.config.ts` headTags.
 - Content-enrichment tracker: `docs/tracking/all-in-one-shopify-docs-content-tracker.json` (resumable, one category per batch).

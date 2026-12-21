@@ -1,78 +1,11 @@
 ---
 id: app-embed
-title: "Growthify app embed — window.gfConfig and the loader"
+title: "App embed: window.gfConfig and loader"
 sidebar_label: App embed
 sidebar_position: 1
 description: "The Growthify Embed injects window.gfConfig and boots the storefront loader, giving every theme block a base URL, a shop identity and a module runtime."
 keywords: [shopify app embed, window.gfConfig, theme app extension embed, storefront loader, growthify ready event, lazy load modules]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Do I have to add the app embed to every template?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. An app embed is theme-wide rather than a section block, so you enable it once per theme and it applies across the storefront.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What happens if the Growthify app embed is switched off?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'window.gfConfig is never defined and the loader never boots, so no module runtime is fetched. Blocks still render their Liquid markup and then sit there with no server to talk to and no visible error.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Why does the app embed have to read Liquid?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Shopify renders Liquid inside extension blocks but not inside static asset files, so the embed is the only place that can resolve shop.permanent_domain, shop.secure_url and the asset CDN base. That is exactly the set of values it injects.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Which modules does the loader fetch?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Eight runtimes exist: popup, reviews, wishlist, bundles, cart, cookie consent, upsells and OTP verification. The loader asks the backend which of them the merchant has enabled and downloads only those.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How much does the embed add to page weight?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Two files always load: growthify-embed.js at 1,095 bytes and loader.js at 4,034 bytes, roughly 5 KB together. Module runtimes are fetched on demand and only for enabled modules.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Is there an event I can hook into once Growthify is ready?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes. The loader dispatches a growthify:ready CustomEvent on the document once the storefront configuration has resolved, with that configuration as the event detail.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Should I leave debug logging on?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Debug logging is a checkbox on the embed that writes Growthify activity to the browser console. It is useful while placing blocks and should be off on a live storefront.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # App embed
 

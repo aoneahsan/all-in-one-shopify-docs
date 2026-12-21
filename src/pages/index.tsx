@@ -46,7 +46,8 @@ function Hero(): ReactNode {
           Growthify documentation
         </Heading>
         <p className="hero__subtitle">
-          Install the app, place its theme blocks, and look up what each of the 16 modules does.
+          Popups, reviews, wishlists, bundles, a cart drawer, and cookie consent, as modules in one app for Shopify store
+          owners. Here you install it, place its theme blocks, and look up what each of the 16 modules does.
         </p>
         <div className={styles.buttons}>
           <Link className="button button--secondary button--lg" to="/getting-started/installation/">

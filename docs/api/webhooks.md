@@ -1,78 +1,11 @@
 ---
 id: webhooks
-title: "Growthify Shopify webhooks — GDPR and lifecycle topics"
+title: "Shopify webhooks: GDPR and lifecycle"
 sidebar_label: Webhooks
 sidebar_position: 2
 description: "The ten Shopify webhook topics Growthify subscribes to, what each handler writes, how GDPR erasure is logged, and why a failed erasure is retried."
 keywords: [shopify webhooks, gdpr compliance webhooks, customers redact, shop redact, app uninstalled, app subscriptions update, hmac verification]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Which Shopify webhooks does Growthify subscribe to?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Ten topics: the three mandatory GDPR compliance topics, plus app/uninstalled, app_subscriptions/update, orders/create, orders/fulfilled, products/create, products/update and inventory_levels/update.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What happens to my data when I uninstall Growthify?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'app/uninstalled marks the shop inactive immediately and deletes its sessions. Shopify then sends shop/redact about 48 hours later, and that handler deletes the shop record and every row that hangs off it.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How is a customer data-deletion request handled?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'customers/redact deletes that customer stored rows within that shop and writes a log entry recording how many records were affected. The log distinguishes a customer who had no rows from a request that was never processed.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Are webhook requests verified?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes. Every request is HMAC-verified by the Shopify Remix adapter before a handler runs, and each event is recorded with its topic, shop, payload and processed flag.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What happens if a GDPR webhook fails?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The handler re-raises the error so Shopify retries the delivery. Acknowledging an erasure or an export that did not actually happen is the failure mode these handlers are written to avoid.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does Growthify send webhooks to my own endpoint?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Webhooks here are inbound only, from Shopify to the app. There is no outbound webhook subscription for merchants, and Merchant API v1 is a pull interface rather than a push one.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Why is the inventory topic named differently from its URL?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The Shopify topic is inventory_levels/update while the receiving route is /webhooks/inventory/update. The topic name is Shopify and the path is ours, and they do not have to match.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Webhooks
 

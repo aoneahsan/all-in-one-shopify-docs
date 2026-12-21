@@ -1,78 +1,11 @@
 ---
 id: entitlements
-title: "Entitlements — how Growthify gates modules by plan"
+title: "How Growthify gates modules by plan"
 sidebar_label: Entitlements
 sidebar_position: 3
 description: "How Growthify gates its 16 modules at request time: a plan rank check, an active-subscription check, a per-shop entitlement row and a monthly usage ceiling."
 keywords: [shopify app gating, entitlements, plan required module, usage limit enforcement, maxusage ceiling, subscription verification]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'What is an entitlement in Growthify?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'A row that records one shop access to one module, carrying whether it is enabled and an optional usage ceiling. It is the unit every gated request is checked against.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What happens to my modules when I downgrade?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The app_subscriptions/update webhook writes the new plan and rewrites the entitlement set in the same transaction. Modules the lower tier does not include lock on the next request. Your data is not deleted.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can switching a module on bypass the plan requirement?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. The toggle records intent; the plan check runs again on the server at every gated request, so a module that is on but not included is still refused.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Are usage limits hard or soft?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Both, in sequence. At 80 percent of the allowance a response carries a warning header; at 100 percent the metered action is refused with HTTP 429 and headers stating the current count and the limit.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'When does a usage counter reset?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'On the calendar month. A period runs from the first day of the month to the last millisecond of its last day, so an allowance is monthly rather than rolling from your install date.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can a per-shop ceiling give a store more than its plan allows?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Where both a plan allowance and a shop ceiling exist, the narrower one is enforced. An override can tighten a limit but never sell more than the plan does.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Why does Growthify ask for the scopes it asks for?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Seven scopes cover products, orders, customers and themes. Two of them, read_orders and read_customers, are Protected Customer Data under Shopify rules and carry extra handling obligations the app is built to meet.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Entitlements
 

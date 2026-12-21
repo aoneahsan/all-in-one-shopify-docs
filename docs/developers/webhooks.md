@@ -1,6 +1,6 @@
 ---
 id: webhooks
-title: "Growthify webhooks: events, payloads and signature checks"
+title: "Webhooks: events, payloads, signatures"
 sidebar_label: Webhooks
 sidebar_position: 4
 description: "Growthify sends a short signed message to your server when a review arrives, a campaign sends or a COD order is confirmed. Every event, its payload, and checks."
@@ -9,57 +9,6 @@ last_update:
   date: 2026-11-21
   author: The Growthify team
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Do Growthify webhooks include customer names or emails?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. A delivery says what happened, when, and the ids, counts and totals involved. It never carries a shopper\'s name, email, phone or address, and there is no setting that adds them. Your code reads those with an access key, read only.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How do I check a Growthify webhook is genuine?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Growthify signs every delivery the Standard Webhooks way: an HMAC-SHA256 of the webhook-id, the webhook-timestamp and the raw body, keyed with your whsec_ signing secret, sent in the webhook-signature header. Compute it over the body exactly as it arrived and compare in constant time.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What happens if my server is down when Growthify sends a webhook?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Growthify tries again after 5 seconds, 5 minutes, 30 minutes, 2 hours, 5 hours, 10 hours and 10 hours, eight tries over about 27 hours, with the same webhook-id each time. An address that fails for 5 days in a row, or answers 410 Gone, is turned off and you are emailed.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I get the same webhook twice?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes, after a retry or when you press Send again. The webhook-id stays the same, so keep the ids you have handled and skip one you have seen.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Which addresses can receive Growthify webhooks?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'An https:// address on port 443 or 8443 that the internet can reach. Private networks, addresses with a name and password in them, and Growthify\'s or Shopify\'s own hosts are refused.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Webhooks
 

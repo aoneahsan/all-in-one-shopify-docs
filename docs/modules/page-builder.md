@@ -1,70 +1,11 @@
 ---
 id: page-builder
-title: Shopify landing page builder sections in Growthify
+title: "Shopify landing page builder sections"
 sidebar_label: Page Builder
 sidebar_position: 12
 description: Growthify builds landing pages from reusable theme sections — hero, countdown, features, testimonials, FAQ, comparison and CTA — with no theme code required.
 keywords: [shopify page builder, landing page, coming soon page, hero section, countdown page, faq section, cta section, theme app blocks]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Are page builder sections real pages or popups?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Real sections. They are server rendered app blocks placed inside your theme through the Theme Editor, so their content is in the page markup and is crawlable rather than injected by JavaScript.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Is there drag and drop editing?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Not a full WYSIWYG canvas. You compose a page by adding and ordering app blocks in the Shopify Theme Editor, which gives you arrangement and live preview but not free form drag and drop. A full editor is explicitly out of scope for now.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I build a coming soon page?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes. A coming soon template combines the hero, countdown and CTA sections. It is a starting arrangement you then edit, not a locked layout.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Do these sections work with any theme?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'They need an Online Store 2.0 theme that supports app blocks. A vintage theme without app block support cannot place section blocks, though it can still use the app embed.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Will page builder content be indexed by search engines?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The content is server rendered into the page markup, so it is crawlable. Whether it is indexed depends on the search engine, your robots and canonical settings, and the page itself. Crawlability is what the module controls.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does the countdown section do anything when it reaches zero?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'It is a display element. It does not publish or unpublish a page, change prices, or release inventory. Any action at the deadline is something you schedule yourself.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Page Builder
 

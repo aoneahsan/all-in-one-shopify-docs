@@ -3,7 +3,7 @@ id: about-the-author
 title: About the author
 sidebar_label: About the author
 sidebar_position: 99
-description: Growthify is built by Ahsan Mahmood, a full-stack engineer specialising in Shopify, Capacitor, and React applications.
+description: "Growthify is built by Ahsan Mahmood, a full-stack engineer specialising in Shopify, Capacitor and React applications, and the founder of Zaions."
 keywords: [ahsan mahmood, aoneahsan, growthify author, shopify developer]
 slug: /about-the-author
 ---

@@ -1,78 +1,11 @@
 ---
 id: theme-blocks
-title: "Growthify theme blocks — 72 Shopify app blocks by target"
+title: "72 Shopify theme blocks, by target"
 sidebar_label: Theme blocks
 sidebar_position: 2
 description: "Growthify ships 72 Liquid app blocks for Shopify themes: five body embeds, one head embed and 66 section blocks, each grouped by where it renders."
 keywords: [shopify app blocks, theme app extension blocks, liquid app blocks, growthify blocks, app embed vs app block, theme editor blocks]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Do I need to add all 72 theme blocks?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Only the Growthify Embed is required. Everything else is added block by block, so a store that uses three modules places a handful of blocks and ignores the rest.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What is the difference between an app embed and an app block?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'An app embed targets the theme document rather than a position in a template, so it applies theme-wide once enabled. An app block is placed inside a section, so you choose the template and the position. Growthify has six embeds and 66 section blocks.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does adding a block edit my theme code?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Theme app extension blocks are served from the app rather than written into your theme files, so uninstalling the app removes their output and leaves no orphaned Liquid behind.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How much JavaScript does a Growthify block add to my storefront?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Only two files always load, and together they are roughly 5 KB. Everything else is per block or per module and loads on demand, so an unused block costs nothing.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Why does my block render but show no data?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Almost always because the Growthify Embed is off, or because its app proxy prefix does not match the one the app is configured with. A block with no base URL has no server to ask.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Are the theme blocks translated?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The extension ships 15 locale files covering the block interface strings. Content you write yourself, such as a popup headline or an FAQ answer, is not translated for you.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can a Growthify block appear in Shopify checkout?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Checkout is closed to theme blocks. Growthify reaches the post-purchase surfaces with separate checkout UI extensions instead.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Theme blocks
 

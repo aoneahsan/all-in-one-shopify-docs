@@ -1,6 +1,6 @@
 ---
 id: verify
-title: "Verifying a Growthify white-label licence by key or domain"
+title: "Verify a white-label licence"
 sidebar_label: Verify a licence
 sidebar_position: 4
 description: "How to check that a Growthify copy is licensed: the licence key, the licence file each copy serves under /.well-known/, and what every verify answer means."
@@ -8,24 +8,6 @@ keywords: [verify white label licence, growthify licence check, well-known licen
 last_update:
   date: 2026-11-13
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        { '@type': 'Question', name: 'How do I check whether a Growthify copy is licensed?', acceptedAnswer: { '@type': 'Answer', text: 'Enter its licence key or the domain it runs on at growthify.aoneahsan.com/verify-license. Verification is run by our licensing service.' } },
-        { '@type': 'Question', name: 'Where does a licensed copy publish its licence?', acceptedAnswer: { '@type': 'Answer', text: 'In a small JSON file under /.well-known/ on its own domain, next to a PDF certificate. The verify page reads that file when you check by domain.' } },
-        { '@type': 'Question', name: 'What does a licence check show?', acceptedAnswer: { '@type': 'Answer', text: 'Public facts only: who the licence is for, its domains, what it covers, and its dates. Never an email, a phone number or a price.' } },
-        { '@type': 'Question', name: 'What does "domain mismatch" mean?', acceptedAnswer: { '@type': 'Answer', text: 'The domain serves a licence file, but the licence in it was issued for a different domain. The copy is running somewhere its licence does not cover.' } },
-        { '@type': 'Question', name: 'What happens to a copy whose licence is revoked?', acceptedAnswer: { '@type': 'Answer', text: 'On its next start it shows a notice that the licence is not active, with a link to the verify page. No data is deleted.' } },
-        { '@type': 'Question', name: 'Does a licence check slow a licensed copy down?', acceptedAnswer: { '@type': 'Answer', text: 'No. A copy asks once when it starts and once when it is opened again, never on a timer, and keeps working if the licensing service cannot be reached.' } },
-        { '@type': 'Question', name: 'Is the verify page still available after a buyout?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Sales stop after a buyout, but every licence sold before it can still be checked.' } },
-      ],
-    })}
-  </script>
-</head>
 
 # Verify a licence
 

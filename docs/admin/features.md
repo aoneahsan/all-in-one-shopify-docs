@@ -1,78 +1,11 @@
 ---
 id: features
-title: "Growthify admin feature screens for Shopify merchants"
+title: "Growthify admin feature screens"
 sidebar_label: Admin features
 sidebar_position: 1
 description: "The 50 Growthify feature screens in the embedded Shopify admin, grouped by SEO, marketing, merchandising, cart and pricing, and fulfilment and operations."
 keywords: [shopify admin features, embedded app admin, seo optimizer, email marketing screen, bulk editor, feature configuration screens]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'How many feature screens does the Growthify admin have?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Fifty feature screens plus their index, which is 51 route files in total. Each screen is a real route with a loader, an action and persistence rather than a placeholder.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Are all the feature screens available on the Free plan?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Each screen belongs to a module, and a module has a required plan. Free covers popups, reviews, wishlist, cookie consent, marketing, merchandising and compliance; the rest need Pro, Growth or Scale.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Is each feature a separate Shopify app?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. They are routes in one embedded admin, sharing the same OAuth session, billing subscription and database. One install, one subscription, one place to configure everything.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does configuring a feature make it appear on my storefront?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Not by itself. A feature screen is the configuration surface; the storefront half is a theme block you place in the Theme Editor, and both are needed before a shopper sees anything.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Which features need my own third-party credentials?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The messaging and AI features. Email marketing, SMS marketing, social auto-posting and the AI-assisted screens run on keys you supply, so the sending account and its costs stay yours.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Do the admin screens store data outside Shopify?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes. Configuration and the records a feature creates are stored in the app database, scoped per shop. Uninstalling triggers Shopify shop/redact, which deletes the shop record and everything hanging off it.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I read feature data out of the admin programmatically?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Partly. Merchant API v1 is read-only and covers the store record, plan usage, reviews and wishlist demand. It is not a general export of every feature screen.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Admin features
 

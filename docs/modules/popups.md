@@ -1,70 +1,11 @@
 ---
 id: popups
-title: Shopify popups and lead capture with Growthify
+title: "Shopify popups and lead capture"
 sidebar_label: Popups
 sidebar_position: 3
 description: Growthify popups cover email capture, spin-to-win, exit intent and announcement bars, with a field builder, targeting rules and frequency capping.
 keywords: [shopify popups, email capture popup, spin to win, exit intent popup, announcement bar, popup targeting, frequency capping]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Where do captured email addresses go?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'They persist in the app database against your shop. When you connect an email provider in the admin, submissions sync to it as well. Provider credentials are stored encrypted at rest and decrypted only at send time.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How many popups can I run at once?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The Free plan allows one active popup. Pro, Growth and Scale all allow unlimited active popups. The limit is enforced by the server at the request that creates or activates a popup, not only in the admin interface.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Will a popup slow my store down?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The popup runtime loads only when the module is enabled, and the announcement bar is server-rendered Liquid that needs no JavaScript to appear. A store with popups disabled downloads none of this code.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I show different popups on different pages?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes. Page targeting matches URL patterns with wildcards, and device targeting can restrict a popup to mobile, tablet or desktop. Both are set per popup in the admin.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does the popup module handle consent for marketing email?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'A popup can include a consent checkbox and the submission records it, but the popup module is not a consent management platform. Cookie and tracking consent is the separate consent module.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How do I stop a popup reappearing on every page view?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Frequency capping controls how often a given shopper sees a popup after dismissing or submitting it. Set it per popup rather than relying on the trigger alone.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Popups
 

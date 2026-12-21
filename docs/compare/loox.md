@@ -3,7 +3,7 @@ id: loox
 title: Moving from Loox to Growthify
 sidebar_label: Loox
 slug: /compare/loox
-description: "What moving from Loox to Growthify would involve today, with Loox's plan prices and listed features, checked December 20, 2026."
+description: "What moving from Loox to Growthify would involve today: Loox's plan prices, and its listed features set beside Growthify's, checked December 20, 2026."
 keywords: [loox alternative, moving from loox, growthify, shopify app comparison]
 last_update:
   date: 2026-12-20

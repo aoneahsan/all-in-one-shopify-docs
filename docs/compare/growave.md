@@ -3,7 +3,7 @@ id: growave
 title: Moving from Growave to Growthify
 sidebar_label: Growave
 slug: /compare/growave
-description: "What moving from Growave to Growthify would involve today, with Growave's plan prices and stated features, checked December 20, 2026."
+description: "What moving from Growave to Growthify would involve today: Growave's plan prices, and its stated features set beside Growthify's, checked December 20, 2026."
 keywords: [growave alternative, moving from growave, growthify, shopify app comparison]
 last_update:
   date: 2026-12-20

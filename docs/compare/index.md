@@ -1,9 +1,9 @@
 ---
 id: index
-title: Moving to Growthify from another Shopify app
+title: "Moving to Growthify from another app"
 sidebar_label: All apps
 slug: /compare
-description: "What moving to Growthify from 14 other Shopify apps would involve, with each app's listed prices and features, checked November 7, 2026."
+description: "What moving to Growthify from 14 other Shopify apps would involve, with each app's listed prices and features on its own page, checked November 7, 2026."
 keywords: [growthify alternatives, moving shopify apps, shopify app comparison]
 last_update:
   date: 2026-12-20

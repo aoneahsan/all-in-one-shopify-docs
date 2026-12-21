@@ -1,6 +1,6 @@
 ---
 id: updates
-title: "White-label updates and renewals for Growthify copies"
+title: "White-label updates and renewals"
 sidebar_label: Updates and renewals
 sidebar_position: 3
 description: "What counts as a Growthify update for a white-label copy, the six months every licence and buyout includes, and how a 3, 6 or 12-month renewal is counted."
@@ -8,23 +8,6 @@ keywords: [white label updates, growthify renewal, licence renewal, shopify app 
 last_update:
   date: 2026-11-13
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        { '@type': 'Question', name: 'How many months of updates does a Growthify licence include?', acceptedAnswer: { '@type': 'Answer', text: 'Six months from the day you pay. A source buyout includes six months too.' } },
-        { '@type': 'Question', name: 'What happens when my updates end?', acceptedAnswer: { '@type': 'Answer', text: 'Your copy keeps running on the version it has. Nothing is switched off. A renewal brings updates back.' } },
-        { '@type': 'Question', name: 'How is a renewal counted if I renew early?', acceptedAnswer: { '@type': 'Answer', text: 'From the later of the renewal date and the day your current updates end, so renewing early adds the full months and loses nothing.' } },
-        { '@type': 'Question', name: 'Is a change made only for my copy an update?', acceptedAnswer: { '@type': 'Answer', text: 'No. Updates are what we ship to Growthify itself. Changes for one copy are custom work, quoted separately.' } },
-        { '@type': 'Question', name: 'Do I need my licence key to renew?', acceptedAnswer: { '@type': 'Answer', text: 'Yes, with the email the licence was issued to. The two must match, which stops anyone renewing or probing a key that is not theirs.' } },
-        { '@type': 'Question', name: 'Can a buyout be renewed?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. After a buyout the same renewal plans are available if you want us to keep shipping updates to your copy.' } },
-      ],
-    })}
-  </script>
-</head>
 
 # Updates and renewals
 

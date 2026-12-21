@@ -1,65 +1,14 @@
 ---
 id: calendar-feeds
-title: "Growthify campaign calendar feeds for Google and Apple"
+title: "Campaign calendar feeds for Google, Apple"
 sidebar_label: Calendar feeds
 sidebar_position: 5
-description: "Subscribe Google Calendar or Apple Calendar to a Growthify feed that shows when campaigns send and popups, bundles and offers start and end. No shopper is in it."
+description: "Subscribe Google Calendar or Apple Calendar to a Growthify feed showing when campaigns send and when popups, bundles and offers start and end. No shopper data."
 keywords: [growthify calendar feed, shopify campaign calendar, ics feed shopify, google calendar subscribe url, apple calendar subscription, marketing calendar shopify]
 last_update:
   date: 2026-11-21
   author: The Growthify team
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'What can a Growthify calendar feed show?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'One kind of dated item per feed: email or text message campaign send times, popup, countdown, announcement bar, bundle or buy one get one start and end dates, or scheduled report runs. It holds your store\'s dates only, never a shopper.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How do I add a Growthify feed to Google Calendar?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Copy the feed address from Other apps. In Google Calendar choose Other calendars, then From URL, and paste it. In Apple Calendar choose File, then New Calendar Subscription.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Who can see my Growthify calendar feed?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Anyone who has the address, because a calendar app cannot sign in. Treat the address like a password and remove the feed if it is shared by mistake; the calendar stops updating straight away.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How often does a Growthify calendar feed update?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Whenever your calendar app checks the address, which each app decides; Google Calendar can take several hours. Growthify answers with the current dates every time.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can a calendar feed change my campaigns?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. A feed only reads dates. Changing a date happens in Growthify, or through the API with an access key.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Calendar feeds
 

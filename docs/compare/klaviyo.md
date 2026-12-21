@@ -3,7 +3,7 @@ id: klaviyo
 title: Moving from Klaviyo to Growthify
 sidebar_label: Klaviyo
 slug: /compare/klaviyo
-description: "What moving from Klaviyo to Growthify would involve today, with Klaviyo's plan prices and listed features, checked December 20, 2026."
+description: "What moving from Klaviyo to Growthify would involve today: Klaviyo's plan prices, and its listed features set beside Growthify's, checked December 20, 2026."
 keywords: [klaviyo alternative, moving from klaviyo, growthify, shopify app comparison]
 last_update:
   date: 2026-12-20

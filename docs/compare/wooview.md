@@ -3,7 +3,7 @@ id: wooview
 title: Moving from Wooview All in one to Growthify
 sidebar_label: Wooview All in one
 slug: /compare/wooview
-description: "What moving from Wooview All in one to Growthify would involve today, with Wooview All in one's plan prices and listed features, checked November 7, 2026."
+description: "What moving from Wooview All in one to Growthify would involve today: its plan prices, and its listed features set beside Growthify's, checked November 7, 2026."
 keywords: [wooview all in one alternative, moving from wooview all in one, growthify, shopify app comparison]
 last_update:
   date: 2026-12-20

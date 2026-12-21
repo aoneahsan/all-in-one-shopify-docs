@@ -1,9 +1,9 @@
 ---
 id: changelog
-title: "Growthify developer changelog: API, assistants and webhooks"
+title: "Growthify developer changelog"
 sidebar_label: Changelog
 sidebar_position: 7
-description: "What changed for code, assistants and webhooks connected to Growthify, newest first, starting with the access keys, MCP, webhooks and two-step sign-in on 2026-11-21."
+description: "What changed for code, assistants and webhooks connected to Growthify, newest first, from the access keys, MCP, webhooks and two-step sign-in on 2026-11-21."
 keywords: [growthify changelog, growthify api changes, growthify mcp release, merchant api v1 changes, growthify webhooks release]
 last_update:
   date: 2026-11-21

@@ -1,6 +1,6 @@
 ---
 id: setup
-title: "Setting up a white-label Growthify copy, step by step"
+title: "Setting up a white-label copy"
 sidebar_label: Setup
 sidebar_position: 2
 description: "The order a licensed Growthify copy goes live in: your Partner app, your domain, your name and colors, the deploy, the licence key, and your first merchant."
@@ -8,23 +8,6 @@ keywords: [white label setup, shopify partner app setup, growthify white label d
 last_update:
   date: 2026-11-13
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        { '@type': 'Question', name: 'What do I need before a white-label copy can go live?', acceptedAnswer: { '@type': 'Answer', text: 'A Shopify Partner account you own, a domain or subdomain you control, your app name, and your logo and colors. Everything else is our side of the work.' } },
-        { '@type': 'Question', name: 'Whose Shopify Partner account does the app live in?', acceptedAnswer: { '@type': 'Answer', text: 'Yours. The app is created in your Partner account under your app name, so merchants install it from you and see your name.' } },
-        { '@type': 'Question', name: 'Do I need to change DNS myself?', acceptedAnswer: { '@type': 'Answer', text: 'Usually one record. We tell you the exact record to add for the domain your merchants will use, and we connect it once it resolves.' } },
-        { '@type': 'Question', name: 'When does the licence key arrive?', acceptedAnswer: { '@type': 'Answer', text: 'The licence email arrives once the payment clears, with the key. The key is marked active when your copy is deployed on its domain.' } },
-        { '@type': 'Question', name: 'Is a setup time guaranteed?', acceptedAnswer: { '@type': 'Answer', text: 'No. Steps that wait on you, on DNS or on Shopify set the pace, so no fixed time is promised. Each step is listed here in the order it happens.' } },
-        { '@type': 'Question', name: 'Can I change my brand after launch?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. A new logo, colors or app name are applied in a later deploy. A change that needs new code is custom work, quoted separately.' } },
-      ],
-    })}
-  </script>
-</head>
 
 # Setting up a white-label copy
 

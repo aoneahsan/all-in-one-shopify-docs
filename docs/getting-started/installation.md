@@ -1,70 +1,11 @@
 ---
 id: installation
-title: Install Growthify and enable the storefront embed
+title: "Install Growthify and turn on the embed"
 sidebar_label: Installation
 sidebar_position: 1
 description: How to install Growthify on a Shopify store, enable the required Growthify Embed app embed, add theme blocks, and verify the install actually works.
 keywords: [growthify installation, shopify app install, theme app extension, app embed, shopify theme editor, install verification]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Do I have to enable the Growthify app embed?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes. It is the only step that is not optional. All 67 non-embed theme blocks depend on it, because the embed is what defines window.gfConfig and boots the loader. With the embed off, blocks render markup but have no server to talk to.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does installing Growthify edit my theme files?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Growthify ships as a theme app extension, so its blocks are added through the Theme Editor and live outside your theme code. Nothing writes into theme.liquid or checkout.liquid, and removing the app removes the blocks.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Which Shopify scopes does Growthify request at install?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'read_products, write_products, read_orders, write_orders, read_customers, read_themes and write_themes. Each one is justified per feature on the Entitlements page, and read_orders with read_customers are Protected Customer Data.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How do I check that the install actually worked?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Three checks: the App embeds panel shows Growthify switched on, a storefront page source contains a window.gfConfig object whose appUrl is /apps/growthify, and a request to /apps/growthify/proxy returns JSON rather than a 404.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I install Growthify from the Shopify App Store today?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Not yet. The App Store listing has not been published, so there is no listing URL. This page documents the install flow that applies once the app is listed, and the developer setup that works today.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Do I need to add all 72 theme blocks?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Add only the blocks for modules you use. A block whose module is disabled has nothing to render, and blocks you never place cost nothing at all.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Installation
 

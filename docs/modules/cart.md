@@ -1,70 +1,11 @@
 ---
 id: cart
-title: Shopify cart drawer and cart upsells in Growthify
+title: "Shopify cart drawer and cart upsells"
 sidebar_label: Cart
 sidebar_position: 7
 description: Growthify turns the cart into a conversion surface with a slide-out drawer, free-shipping progress, cross-sell, add-ons, gift messages and a terms checkbox.
 keywords: [shopify cart drawer, free shipping bar, cart cross sell, cart donation, gift message, cart upsell, shipping protection, cart terms]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Does the cart drawer replace my theme cart?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No, it augments it. You place the drawer block where you want it and your theme native cart page keeps working. Shoppers who navigate straight to the cart page are unaffected.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How does the free shipping bar know the threshold?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'You set the threshold in the admin and the bar renders progress toward it. The bar is a display of your configured number; it does not create the shipping rate itself, which stays in Shopify shipping settings.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I collect donations in the cart?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The donation add-on collects a configurable amount as part of the order. Growthify does not disburse the money or handle any charity relationship; the payout arrangement is entirely yours.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What is the difference between cart cross sell and post purchase upsell?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Cross sell happens before checkout, inside the cart, and changes the order being placed. A post purchase upsell happens after the order is paid for, on the thank you page, and creates a separate offer. They are different modules.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does the cart module require a paid plan?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes. The smart cart module requires Pro or higher and is off by default. Order level add ons that need a checkout extension carry their own Shopify side requirements on top.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Is the cart countdown a real deadline?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'It is a display element you configure. It does not reserve inventory and it does not expire a cart. Presenting a countdown as a genuine hold when nothing is held is a claim you should avoid making.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Cart
 

@@ -1,70 +1,11 @@
 ---
 id: wishlist
-title: Shopify wishlist and save for later with Growthify
+title: "Shopify wishlist and save for later"
 sidebar_label: Wishlist
 sidebar_position: 5
 description: Growthify wishlists let shoppers save products for later, share a list, and revisit recently viewed items, with demand readable per product via the API.
 keywords: [shopify wishlist, save for later, shareable wishlist, recently viewed products, wishlist demand, guest wishlist]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Do shoppers need an account to use the wishlist?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. A guest wishlist is kept in the browser so anyone can save an item immediately. A signed-in customer gets a list stored against their account, which survives clearing the browser and follows them across devices.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I see which products are saved most often?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes. The Merchant API wishlist endpoint returns save counts aggregated per product, with the most recent save time. It never returns which customer saved what.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Why does the API not tell me who saved a product?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Because that is buyer data a third-party integration has no claim on. The grouping happens in the database, so customer identifiers are never put on the wire on the way to producing a count.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How many wishlist items can a store hold?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: '500 on Free, 5,000 on Pro, 25,000 on Growth and unlimited on Scale. The ceiling is on stored items across the shop and is enforced server side.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does the wishlist send back in stock alerts?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Not from this module. Stock alerts are a separate capability and the wishlist does not currently trigger them. Saving an item records intent; it does not subscribe the shopper to notifications.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What happens to a guest wishlist when the shopper signs in?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The guest list lives in the browser and the account list lives on the server. Automatic merging of the two is roadmap rather than shipped behaviour, so treat them as separate today.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Wishlist
 

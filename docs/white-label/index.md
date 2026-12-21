@@ -1,6 +1,6 @@
 ---
 id: index
-title: "Growthify white-label licence: what we run under your name"
+title: "Growthify white-label licence explained"
 sidebar_label: Overview
 sidebar_position: 1
 slug: /white-label
@@ -9,24 +9,6 @@ keywords: [growthify white label, white label shopify app, resell shopify app, s
 last_update:
   date: 2026-11-14
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        { '@type': 'Question', name: 'What is a Growthify white-label licence?', acceptedAnswer: { '@type': 'Answer', text: 'A licence to offer Growthify to your own merchants under your name. We host and deploy it, connect your domain and apply your name, logo and colors. It includes six months of updates and no source code.' } },
-        { '@type': 'Question', name: 'Does a white-label licence include the source code?', acceptedAnswer: { '@type': 'Answer', text: 'No. Source code changes hands only with a source buyout, which also ends sales of Growthify to anyone else.' } },
-        { '@type': 'Question', name: 'Will my white-label copy be listed on the Shopify App Store?', acceptedAnswer: { '@type': 'Answer', text: 'Not as part of the licence. Your copy is an app in your own Shopify Partner account. You can apply for a listing; Shopify reviews it, and no listing is promised.' } },
-        { '@type': 'Question', name: 'Which platform groups can I license today?', acceptedAnswer: { '@type': 'Answer', text: 'The web group: the embedded Shopify app, the theme app extension and the merchant site. The Android app is not on Google Play yet, so the mobile group is not offered.' } },
-        { '@type': 'Question', name: 'Can another company license the same product?', acceptedAnswer: { '@type': 'Answer', text: 'Yes, until somebody buys Growthify outright. After a buyout no new licences are sold, and licences sold before it keep their terms.' } },
-        { '@type': 'Question', name: 'Is there anything to pay after a buyout?', acceptedAnswer: { '@type': 'Answer', text: 'Yes, a royalty. The buyer pays us 7% of the gross revenue Growthify earns, not counting sales tax or VAT collected. It is paid every quarter with a revenue statement, for as long as Growthify earns revenue, and it is still owed after the buyer resells it.' } },
-        { '@type': 'Question', name: 'Where are the prices?', acceptedAnswer: { '@type': 'Answer', text: 'On the white-label pricing page of the Growthify site, which reads them live from the licensing service. This documentation does not repeat them, so it can never disagree with the price you would pay.' } },
-      ],
-    })}
-  </script>
-</head>
 
 # White-label licence
 

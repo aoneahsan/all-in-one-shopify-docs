@@ -3,7 +3,7 @@ id: rivo
 title: Moving from Rivo to Growthify
 sidebar_label: Rivo
 slug: /compare/rivo
-description: "What moving from Rivo to Growthify would involve today, with Rivo's plan prices and listed features, checked December 20, 2026."
+description: "What moving from Rivo to Growthify would involve today: Rivo's plan prices, and its listed features set beside Growthify's, checked December 20, 2026."
 keywords: [rivo alternative, moving from rivo, growthify, shopify app comparison]
 last_update:
   date: 2026-12-20

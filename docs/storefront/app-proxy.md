@@ -1,6 +1,6 @@
 ---
 id: app-proxy
-title: "Shopify App Proxy routing for Growthify storefronts"
+title: "Shopify App Proxy routing for Growthify"
 sidebar_label: App proxy
 sidebar_position: 3
 description: "How Growthify storefront blocks reach the backend through the Shopify App Proxy at /apps/growthify, and which guards run before any data is read."
@@ -14,73 +14,6 @@ keywords:
     hmac sha256 signature,
   ]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Why do storefront blocks not call the Growthify backend directly?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Because a direct call is cross-origin and carries no Shopify context. The app proxy gives the same request a same-origin path on the shop domain and a signed query string the server can verify, so no CORS grant is needed and the app host never appears in storefront markup.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What is the difference between the app proxy prefix and the subpath?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The prefix is the first path segment and Shopify accepts only a, apps, community or tools. The subpath is the second segment and is yours to choose. Growthify uses the prefix apps and the subpath growthify, which produces /apps/growthify.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'My storefront calls return 404 — what is wrong?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Check three things in order: the Growthify app embed is enabled, the embed App proxy prefix setting matches the subpath the app is configured with, and an app proxy exists in the Partner Dashboard pointing at the app root rather than a sub-path.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does the app proxy verify that a request really came from Shopify?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Shopify signs a proxied request with HMAC-SHA256 over the sorted query parameters using the app secret. Growthify recomputes that signature and compares it in constant time, rejecting a request whose signature is present but wrong with HTTP 401.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does the app proxy work for a shop that has not installed Growthify?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. The proxy is created by the app installation, and every handler resolves the shop from the request before reading anything. With no shop record the endpoints answer with an empty result rather than data.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Are proxied requests rate-limited?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes. The default budget is 60 requests per minute per shop, IP and route, and write paths set tighter limits such as 10 per minute. A refusal is HTTP 429 with X-RateLimit-Limit, X-RateLimit-Remaining and X-RateLimit-Reset headers.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I use the app proxy as a public API for my own scripts?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'It is not built for that. For reading your own store data from your own systems, use the Merchant API v1 with a saio_ bearer key, which is a separate, read-only plane with its own error codes and pagination.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # App proxy
 

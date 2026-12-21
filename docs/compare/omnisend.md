@@ -3,7 +3,7 @@ id: omnisend
 title: Moving from Omnisend to Growthify
 sidebar_label: Omnisend
 slug: /compare/omnisend
-description: "What moving from Omnisend to Growthify would involve today, with Omnisend's plan prices and listed features, checked December 20, 2026."
+description: "What moving from Omnisend to Growthify would involve today: Omnisend's plan prices, and its listed features set beside Growthify's, checked December 20, 2026."
 keywords: [omnisend alternative, moving from omnisend, growthify, shopify app comparison]
 last_update:
   date: 2026-12-20

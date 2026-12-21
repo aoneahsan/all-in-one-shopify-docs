@@ -1,70 +1,11 @@
 ---
 id: overview
-title: Growthify modules overview — the full capability map
+title: "Growthify modules: the capability map"
 sidebar_label: Overview
 sidebar_position: 1
 description: The 16 entitlement modules and 15 numbered module specs that make up Growthify, how they differ, and how each one reaches the storefront or admin.
 keywords: [growthify modules, shopify modules, entitlement modules, popups reviews bundles cart consent analytics, module gating]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Why are there 16 modules in one list and 15 in another?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'They are different lists. Sixteen entitlement module ids are what the app gates plan access on. Fifteen numbered specifications, 00 through 14, are the engineering documents. The specs include infrastructure no plan can withhold, and the entitlement list includes capability groups no single spec covers.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Do I have to use every module?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Modules toggle independently and a disabled module ships no storefront JavaScript at all. Most stores run a handful. Turning one off removes its cost rather than merely hiding its settings.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Which modules are available on the Free plan?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Popup, reviews, wishlist, cookie consent, marketing, merchandising and compliance are available from Free and default to on. Bundles, cart, fulfillment, i18n and seo require Pro. Reports, ai, b2b and loyalty require Growth.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What is the difference between a module and an admin feature screen?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'A module is the unit of plan gating and of storefront runtime loading. An admin feature screen is a configuration surface. There are 51 feature screens, and several of them configure capabilities that belong to the same entitlement module.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does enabling a module immediately change my storefront?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Not by itself. Enabling makes the module available and lets its runtime load, but most modules render through a theme block you still have to place in the Theme Editor. Consent and popups are the common exceptions since they render site-wide.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can a module be available but switched off?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes, and it is an ordinary state. The Merchant API reports the two facts separately: hasAccess is whether your plan includes the module, isEnabled is whether you have switched it on.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Modules overview
 

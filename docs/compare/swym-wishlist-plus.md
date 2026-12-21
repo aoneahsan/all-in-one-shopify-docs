@@ -3,7 +3,7 @@ id: swym-wishlist-plus
 title: Moving from Swym Wishlist Plus to Growthify
 sidebar_label: Swym Wishlist Plus
 slug: /compare/swym-wishlist-plus
-description: "What moving from Swym Wishlist Plus to Growthify would involve today, with Swym Wishlist Plus's plan prices and listed features, checked December 20, 2026."
+description: "What moving from Swym Wishlist Plus to Growthify would involve today: its plan prices, and its listed features beside Growthify's, checked December 20, 2026."
 keywords: [swym wishlist plus alternative, moving from swym wishlist plus, growthify, shopify app comparison]
 last_update:
   date: 2026-12-20

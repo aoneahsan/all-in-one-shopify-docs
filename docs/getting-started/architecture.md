@@ -1,70 +1,11 @@
 ---
 id: architecture
-title: Growthify architecture — surfaces, data flow and stack
+title: "Growthify architecture and data flow"
 sidebar_label: Architecture
 sidebar_position: 2
 description: How the Growthify Remix backend, theme app extension, app proxy and web app fit together, and why one embed loads one loader on the storefront.
 keywords: [growthify architecture, remix shopify app, theme app extension, app proxy, supabase postgres, prisma, monorepo, storefront loader]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Why does Growthify use one app embed instead of separate scripts per feature?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Because sixteen modules worth of script tags on every page would damage Core Web Vitals for stores using two of them. One embed boots one loader, and the loader fetches only the runtimes for enabled modules. The two always-loaded scripts total roughly 5 KB.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Is Firebase part of the Growthify backend?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Firebase provides static hosting for the web app and nothing else. Authentication is Supabase Auth, the database is Supabase PostgreSQL, and server logic runs in the Remix app. Firestore is locked down and unused.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does Growthify use a separate development database?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. One hosted Supabase PostgreSQL project serves both development and production. That is why migrations are forward-only and additive, and why any workflow that can drop and recreate the schema is refused.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Why do storefront blocks call an app proxy instead of the backend directly?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The proxy gives storefront requests a same-origin path and a Shopify-signed envelope the server can verify. Calling the backend host directly would need CORS, would expose the host, and would carry no proof that the request came from that shop.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Is there a CI/CD pipeline that deploys Growthify?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Continuous integration runs tests only. Every deployment is a deliberate manual command, which is a recorded project decision rather than an oversight.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How many routes does the backend have?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'As audited on 2026-09-12 the Remix app had 274 route files: 55 storefront API routes, 51 admin feature screens, the admin API, the embedded admin pages, six webhook receivers and the health endpoints.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Architecture
 

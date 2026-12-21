@@ -1,6 +1,6 @@
 ---
 id: index
-title: "Growthify for developers: keys, assistants and webhooks"
+title: "Growthify for developers"
 sidebar_label: Overview
 sidebar_position: 0
 description: "Reach one store's Growthify settings, campaigns, offers, rules, reviews and reports from your own code, Claude or ChatGPT, webhooks or a calendar feed."
@@ -9,57 +9,6 @@ last_update:
   date: 2026-11-21
   author: The Growthify team
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Where do I set up keys, assistants and webhooks for Growthify?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'In the Growthify dashboard on the web, under Other apps. Everything there is made for one connected store at a time, and each key, assistant, webhook address and calendar feed reaches only that store.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can an outside app change my shoppers\' details?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Shopper records such as subscribers, chat conversations, loyalty members, cash on delivery orders, saved addresses, wishlists and review authors are read only from outside Growthify, and only a fixed list of fields goes out. Nothing outside Growthify can change, delete or message a shopper.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can an assistant like Claude delete things in my store?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'An assistant can only ask. Each delete it asks for sends you a link to Growthify, where you see the item and choose Keep it or Delete it within 10 minutes. Nothing goes until you say yes.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does my old Merchant API v1 key still work?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes. A saio_ key keeps working as it did and shows in Other apps with a Merchant API v1 badge. It cannot be shown again because it was stored as a hash. Replace turns it into a gfy_pat_ key with the reach you choose, and the old key keeps working for 24 hours.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How many keys and requests does my plan allow?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Limits are per store. Free: 5 keys, 5,000 requests a day, 3 webhook addresses, 3 assistants, 2 calendar feeds. Pro and Growth: 25 keys, 50,000 requests, 20 addresses, 10 assistants, 10 feeds. Scale: 50 keys, 100,000 requests, 40 addresses, 25 assistants, 20 feeds.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Growthify for developers
 

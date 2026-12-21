@@ -1,6 +1,6 @@
 ---
 id: access-keys
-title: "Growthify access keys: make, show, replace and remove"
+title: "Access keys: make, show, replace, remove"
 sidebar_label: Access keys
 sidebar_position: 1
 description: "A Growthify access key lets your own code read or change one store's data. Choose its reach and expiry, show it again safely, and move from Merchant API v1."
@@ -9,57 +9,6 @@ last_update:
   date: 2026-11-21
   author: The Growthify team
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'What does a Growthify access key look like?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'It starts with gfy_pat_, followed by 43 random characters and an 8-character check. The check lets Growthify spot a mistyped key before it looks anything up.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I see a Growthify key again after I made it?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes, with Show the key in Other apps, within 10 minutes of signing in. If two-step sign-in is on, it asks for the six digits too, even on a browser that skips the code.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Why does my key have to run out?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'A key that can change or delete always runs out after 30, 90 or 365 days. Only a key that just reads can be kept until you remove it. Growthify emails you a week before any key runs out.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I add more permissions to an existing key?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. A key cannot be widened after it is made. Make a new key with the reach you need, move your code to it, and remove the old one.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What happens to my Merchant API v1 saio_ key?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'It keeps working as it did. Replace makes a gfy_pat_ key with the reach you choose, and the saio_ key keeps working for 24 hours so your code has time to switch.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Access keys
 

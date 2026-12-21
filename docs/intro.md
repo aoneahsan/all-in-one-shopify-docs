@@ -1,71 +1,12 @@
 ---
 id: intro
-title: Introduction to Growthify for Shopify merchants
+title: "Introduction to Growthify for merchants"
 sidebar_label: Introduction
 sidebar_position: 1
 description: Growthify is a growth and conversion suite for Shopify, delivered as one embedded app plus a theme extension. Learn what it includes and how it is built.
 keywords: [growthify, shopify app, conversion suite, all in one shopify, shopify popups, product reviews, bundle discounts, cart upsell, theme app extension]
 slug: /intro
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Is Growthify one app or several?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'One. A single embedded Shopify app plus one theme app extension. Every module shares the same install, the same billing subscription, the same database and the same admin, which is what makes disabling a module actually remove its cost.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does enabling every module slow down my storefront?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Only enabled modules ship JavaScript. One app embed loads two small scripts totalling roughly 5 KB, and that loader fetches a module runtime only when the merchant has switched that module on. Theme blocks themselves are server-rendered Liquid.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Why do some pages say 16 modules and others say 15?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'They are two different lists. The app gates access with 16 entitlement module ids. The engineering specifications are numbered 00 to 14, which is 15 documents. Neither number is wrong and they are not the same set, so never treat one as a recount of the other.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Is there a free plan?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes. Free costs 0 US dollars per month and includes one active popup, a 10,000 view allowance, 100 reviews, 500 wishlist items and 3 bundles. Pro is 29 dollars, Growth 79 and Scale 199, each with a 14-day trial.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What database does Growthify use?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Supabase PostgreSQL, reached through Prisma. The companion web app also uses Supabase Auth for sign-in. Firebase is used for static hosting of the web app only, not for authentication or data.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I read my Growthify data from my own systems?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes, through the read-only Merchant API v1. A per-store bearer key gives you the store record, current-period usage counters, published review content and wishlist demand aggregated per product.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Introduction
 

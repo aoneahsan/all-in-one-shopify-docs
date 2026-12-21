@@ -1,6 +1,6 @@
 ---
 id: api
-title: "The Growthify API: addresses, examples and every resource"
+title: "The Growthify API: every resource"
 sidebar_label: The API
 sidebar_position: 2
 description: "Read and change one store's Growthify campaigns, offers, rules, reviews and reports over HTTPS with an access key: requests, answers, errors, pages and limits."
@@ -9,57 +9,6 @@ last_update:
   date: 2026-11-21
   author: The Growthify team
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'What is the Growthify API base address?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'https://mldbdtltrxojmqzglupg.supabase.co/functions/v1/api/v1. Every resource sits under it, such as /popups or /bundles/{id}, and the OpenAPI document is at /openapi.json.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How do I page through a long list in the Growthify API?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Each list answers up to 50 rows (20 unless you set limit) and a meta.next_cursor. Pass it back as cursor to get the next page; it is null on the last page. A cursor lasts 15 minutes and only fits the same filters and sort.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What are the Growthify API rate limits?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Each key or assistant can make 120 requests a minute. The store also has a daily number from its plan, shared by every key and assistant: 5,000 on Free, 50,000 on Pro and Growth, 100,000 on Scale. It starts again at midnight UTC.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can the API send an email campaign?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Sending stays a button in Growthify. The API reads a campaign and its results, and edits or deletes a draft; a campaign that is scheduled, sending or sent cannot be changed from outside.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Why does the API answer not_found for something I can see in Growthify?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The key reaches one store, and only what it was ticked for. A row of another store, a row the key cannot change in its current state, and a missing row all answer the same not_found, so the API never confirms that something exists elsewhere.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # The Growthify API
 

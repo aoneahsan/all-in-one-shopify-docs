@@ -3,7 +3,7 @@ id: pagefly
 title: Moving from PageFly to Growthify
 sidebar_label: PageFly
 slug: /compare/pagefly
-description: "What moving from PageFly to Growthify would involve today, with PageFly's plan prices and listed features, checked December 20, 2026."
+description: "What moving from PageFly to Growthify would involve today: PageFly's plan prices, and its listed features set beside Growthify's, checked December 20, 2026."
 keywords: [pagefly alternative, moving from pagefly, growthify, shopify app comparison]
 last_update:
   date: 2026-12-20

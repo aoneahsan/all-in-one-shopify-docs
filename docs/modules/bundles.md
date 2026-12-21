@@ -1,70 +1,11 @@
 ---
 id: bundles
-title: Shopify bundles and quantity break discounts in Growthify
+title: "Shopify bundles and quantity breaks"
 sidebar_label: Bundles
 sidebar_position: 6
 description: Growthify bundles cover quantity breaks, BOGO and mix-and-match, applied at checkout through Shopify Functions rather than fragile cart scripts.
 keywords: [shopify bundles, quantity breaks, bogo discount, mix and match, frequently bought together, shopify functions, tiered pricing]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'How are bundle discounts applied at checkout?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Through Shopify Functions. Quantity break and BOGO logic run as discount functions inside Shopify checkout, which means the price a shopper sees at checkout is calculated by Shopify rather than by a cart script that a theme change could break.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Why not use cart scripts or line item hacks?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Because they run outside checkout and can disagree with the price actually charged. A discount function is evaluated by Shopify in the checkout itself, so the displayed saving and the charged total come from the same place.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can discounts stack?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Mix and match supports conditional stacking and you control which combinations are allowed in the admin. Stacking with Shopify native discount codes is governed by your store discount combination settings, not by Growthify.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How many bundles can I create?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: '3 on Free, 20 on Pro, 100 on Growth and unlimited on Scale. The bundles module itself requires Pro or higher, so the Free allowance applies to the ceiling rather than to day to day use.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Do quantity breaks show on the product page?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes, through the quantity breaks block, which renders the tier table with a best value badge and a savings figure. The block displays the offer; the function applies it at checkout.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Are fixed predefined bundles supported?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Quantity breaks, BOGO and mix and match are what ships. Fixed bundles that combine specific products into one purchasable unit, and variant level bundles, are roadmap rather than current behaviour.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Bundles
 

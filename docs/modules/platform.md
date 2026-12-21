@@ -1,70 +1,11 @@
 ---
 id: platform
-title: Growthify platform and loader — OAuth, billing, webhooks
+title: "Platform, loader, OAuth and billing"
 sidebar_label: Platform & Loader
 sidebar_position: 2
 description: The Growthify foundation — Shopify OAuth and sessions, App Subscriptions billing, GDPR and lifecycle webhooks, entitlements, and the lazy storefront loader.
 keywords: [shopify oauth, app subscriptions billing, gdpr webhooks, prisma sessions, storefront loader, entitlement initialisation, lazy loading]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Does Growthify use license keys?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. All gating runs through Shopify App Subscriptions. There is no key to enter, nothing to lose, and no separate payment processor. Removing the app removes access.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What happens to my data when I uninstall?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The app/uninstalled webhook marks the shop inactive and stops processing immediately. Shopify later sends shop/redact, which erases shop-scoped data across 254 tables while retaining a hashed audit record for compliance.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Why do entitlements exist before I touch anything?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Because the install hook creates all sixteen entitlement rows in one transaction. Without that, the first module toggle would hit a missing row. Doing it in one transaction also means an install cannot leave a shop half provisioned.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How large is the always-loaded storefront JavaScript?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Roughly 5 KB in total across the two scripts that always load: the embed script at about 1,095 bytes and the loader at about 4,034 bytes. Everything else loads only for modules you enabled.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Are webhooks verified?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes. Every webhook request is HMAC-verified by the Shopify Remix adapter before any handler runs, and payloads are validated again at runtime. An unverified request never reaches business logic.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What happens if my subscription changes?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The app_subscriptions/update webhook records the new plan. Gated features re-evaluate on the next request, so an upgrade takes effect immediately and a downgrade locks what the lower tier no longer includes.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Platform & Loader
 

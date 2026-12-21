@@ -97,6 +97,15 @@ const config: Config = {
           changefreq: 'weekly',
           priority: 0.7,
           lastmod: 'date',
+          // /feed/ and /sitemap/ list every page and have no source file of their own, so each changes when the
+          // newest page does: they take that page's date instead of none.
+          createSitemapItems: async ({ defaultCreateSitemapItems, ...params }) => {
+            const items = await defaultCreateSitemapItems(params);
+            const newest = items.map((item) => item.lastmod ?? '').sort().at(-1);
+            return items.map((item) =>
+              !item.lastmod && newest && /\/(feed|sitemap)\/$/.test(item.url) ? { ...item, lastmod: newest } : item,
+            );
+          },
         },
       } satisfies Preset.Options,
     ],
@@ -191,6 +200,7 @@ const config: Config = {
             { label: 'Pricing', href: 'https://growthify.aoneahsan.com/pricing' },
             { label: 'Install Growthify', to: '/getting-started/installation/' },
             { label: 'What changed (feed)', to: '/feed/' },
+            { label: 'Every page (sitemap)', to: '/sitemap/' },
             { label: 'Products from Zaions', to: '/ecosystem/' },
             { label: 'Privacy', to: '/legal/privacy/' },
             { label: 'Terms', to: '/legal/terms/' },

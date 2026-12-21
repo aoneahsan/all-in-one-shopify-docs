@@ -3,7 +3,7 @@ id: upsell-com-reconvert
 title: Moving from Upsell.com to Growthify
 sidebar_label: Upsell.com
 slug: /compare/upsell-com-reconvert
-description: "What moving from Upsell.com to Growthify would involve today, with Upsell.com's plan prices and listed features, checked December 20, 2026."
+description: "What moving from Upsell.com to Growthify would involve today: Upsell.com's plan prices, and its listed features beside Growthify's, checked December 20, 2026."
 keywords: [upsell.com alternative, moving from upsell.com, growthify, shopify app comparison]
 last_update:
   date: 2026-12-20

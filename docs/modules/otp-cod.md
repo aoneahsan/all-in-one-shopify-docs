@@ -1,70 +1,11 @@
 ---
 id: otp-cod
-title: OTP verification and cash on delivery for Shopify
+title: "OTP checks and cash on delivery"
 sidebar_label: OTP / COD
 sidebar_position: 11
 description: Growthify OTP/COD reduces fake cash-on-delivery orders with phone verification, rate-limited codes, attempt caps and auto-cancel for unverified orders.
 keywords: [shopify otp verification, cash on delivery, cod verification, phone otp, reduce fake orders, twilio byok, whatsapp otp, order auto cancel]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Which providers can send the OTP?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Email works as the free baseline with no provider needed. For SMS and WhatsApp you bring your own credentials for Twilio, MessageBird or the WhatsApp Business API. Credentials are stored encrypted and decrypted only at send time.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does OTP verification stop fake orders completely?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No tool can. Verification confirms the person controls the phone number or mailbox they gave, which removes the cheapest kind of fake order. It is one layer of defence, not a guarantee.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How long is a code valid and how many tries are allowed?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'A code expires after ten minutes. A shopper may attempt verification at most five times, and no more than three codes may be requested in any five minute window.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What happens to an order that is never verified?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Unverified orders are auto cancelled after a 24 hour timeout, so an unconfirmed cash on delivery order does not sit in your fulfilment queue indefinitely.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Are the OTP codes stored in plain text?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Codes are six digits and stored hashed with SHA-256, so the stored value cannot be read back and replayed. Provider credentials are separately encrypted at rest.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Do I need Shopify Plus for this module?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Not for the storefront verification flow. Checkout UI extensions require Shopify Plus, so verification presented inside checkout itself carries that Shopify side requirement while the storefront flow does not.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # OTP / COD
 

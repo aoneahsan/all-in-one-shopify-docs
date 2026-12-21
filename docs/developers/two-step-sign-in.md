@@ -1,6 +1,6 @@
 ---
 id: two-step-sign-in
-title: "Two-step sign-in for the Growthify web dashboard, explained"
+title: "Two-step sign-in for the web dashboard"
 sidebar_label: Two-step sign-in
 sidebar_position: 6
 description: "Add six digits from an authenticator app after Google sign-in, keep ten recovery codes, remember a browser for 7 days, and what support checks if you lose both."
@@ -9,57 +9,6 @@ last_update:
   date: 2026-11-21
   author: The Growthify team
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Do I have to turn on two-step sign-in for Growthify?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No, it is your choice for your own stores. Once it is on, showing or making a key or a webhook secret asks for the code too. Growthify team accounts must have it on.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Which authenticator apps work with Growthify?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Any app that makes time-based six-digit codes, such as Google Authenticator, Microsoft Authenticator or 1Password. You scan a QR code or type the setup key.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What if I lose my phone?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Use one of your ten recovery codes instead of the six digits. Each works once. Two-step sign-in stays on, and Growthify asks you to set up the new phone straight away.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What does Remember this browser do?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'On a browser that is yours alone, it skips the six digits for 7 days. Google is still asked every time, and showing a key or a secret still asks for the code. It is off unless you tick it.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'I lost my phone and my recovery codes. Can support help?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes. Write to support from the email on your account. Support confirms the account is yours with at least two checks, such as naming a store on it and its myshopify.com address, then turns two-step sign-in off. Support never asks for a key, a secret or a shopper\'s details.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Two-step sign-in
 

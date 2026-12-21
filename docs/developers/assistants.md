@@ -1,65 +1,14 @@
 ---
 id: assistants
-title: "Connect Growthify to Claude, ChatGPT, Claude Code or Cursor"
+title: "Growthify in Claude, ChatGPT and Cursor"
 sidebar_label: Assistants
 sidebar_position: 3
-description: "Give Claude, ChatGPT, Claude Code or Cursor one store's Growthify data through MCP: the address, the steps for each app, what it can do, and how deletes wait for you."
+description: "Give Claude, ChatGPT, Claude Code or Cursor one store's Growthify data through MCP: the address, the steps for each app, and how deletes wait for you."
 keywords: [growthify mcp, claude shopify connector, chatgpt shopify app, mcp server shopify, claude code mcp, cursor mcp, ai assistant shopify store]
 last_update:
   date: 2026-11-21
   author: The Growthify team
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'What address do I give Claude or ChatGPT for Growthify?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'https://mldbdtltrxojmqzglupg.supabase.co/functions/v1/mcp. Add it as a custom connector. The assistant then opens Growthify, where you sign in, pick the store and tick what it can do.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can an assistant reach more than one of my stores?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Each connection reaches one store, which you choose on the consent page. Connect it again for another store.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can Claude or ChatGPT delete a campaign in my store?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'It can ask. Each delete it asks for sends you a link to Growthify showing the item as your store has it now. Nothing goes until you press Delete it, and the request runs out after 10 minutes.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can an assistant read my shoppers\' emails?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Only if you tick that shopper record, and only read only. Subscribers include an email or phone number; other records, such as cash on delivery orders and review authors, never include the shopper\'s email or phone at all.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How do I disconnect an assistant from Growthify?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'In Other apps, under Connected to this store, press Remove twice. It loses access straight away, including any token it already holds.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Assistants
 

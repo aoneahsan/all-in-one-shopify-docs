@@ -1,70 +1,11 @@
 ---
 id: upsells
-title: Post-purchase and thank-you page upsells for Shopify
+title: "Post-purchase and thank-you upsells"
 sidebar_label: Upsells
 sidebar_position: 9
 description: Growthify upsells add offers after the sale through Shopify checkout UI extensions, on the thank-you and order-status pages, without risking the original order.
 keywords: [shopify upsell, post purchase upsell, thank you page upsell, checkout extension, order status block, one click offer, shopify plus]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Where do post-purchase upsells appear?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'On Shopify thank you and order status pages, through checkout UI extensions. Nothing edits checkout.liquid, and the offer appears after the original order is already placed and paid for.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can an upsell put my original order at risk?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No, and that is the point of offering after the sale. The first order is complete before the offer is shown, so a shopper declining or abandoning the upsell keeps the purchase you already made.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Do I need Shopify Plus for this module?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Checkout upsells inside the checkout itself require Shopify Plus. Thank you page and order status extensions are available more widely, so a non Plus store can use those surfaces but not in checkout ones.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What is the current state of this module?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The checkout UI extensions exist and are fixture tested offline. The broader offer engine, including rules, targeting, funnel analytics and A/B testing, is specified but not built, so treat this page as describing the shipped extensions plus a stated roadmap.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How is a post-purchase upsell different from a cart cross-sell?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'A cart cross-sell changes the order being built, before checkout. A post-purchase upsell is a separate offer made after payment. One can increase or jeopardise the current order; the other cannot affect it at all.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does the order status block only show offers?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'It is a general content surface on the post checkout page. Offers are one use; shipping expectations, care instructions or a support pointer are equally valid content for it.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Upsells
 

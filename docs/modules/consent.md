@@ -1,70 +1,11 @@
 ---
 id: consent
-title: GDPR cookie consent banner for Shopify — Growthify
+title: "GDPR cookie consent banner for Shopify"
 sidebar_label: Consent
 sidebar_position: 8
 description: Growthify cookie consent gives you a configurable banner, category toggles, script blocking until consent, region rules, language packs and an audit log.
 keywords: [gdpr cookie consent, shopify cookie banner, consent mode, consent audit log, ccpa, cookie scanner, script blocking, region targeting]
 ---
-
-<head>
-  <script type="application/ld+json">
-    {JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Is Growthify consent a full legal compliance service?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. It is a configurable banner with category toggles, script blocking, region rules, language packs and an audit log. It is tooling, not legal advice, and it does not determine what your store is obliged to do.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does the banner actually block scripts before consent?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes, script blocking until consent is part of the module. A banner that only records a choice while trackers already ran is the common failure this is designed to avoid, so configure the categories carefully.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Which regions can I target?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The module ships region targeting for the EU, the United Kingdom, Canada, Brazil and the United States, so you can show a banner where it is required rather than everywhere.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What does the consent audit log record?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Consent decisions, kept so that you can demonstrate a choice was made rather than assumed. It is the evidence half of consent, which a banner alone does not give you.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Is IAB TCF 2.0 supported?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. TCF 2.0 is explicitly out of scope for the current module. If your advertising stack requires a registered TCF consent management platform, this module does not replace one.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How many languages does the consent copy support?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Consent copy ships as language packs covering eight languages, with automatic detection from the storefront locale, so a shopper sees accept and reject wording in their own language.',
-          },
-        },
-      ],
-    })}
-  </script>
-</head>
 
 # Cookie Consent
 

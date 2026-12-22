@@ -56,7 +56,12 @@ const config: Config = {
   // otherwise.
   trailingSlash: true,
 
-  plugins: [docsFeed, localPaths],
+  plugins: [
+    docsFeed,
+    localPaths,
+    // The author page moved to the one URL every Zaions product uses; the old address keeps working.
+    ['@docusaurus/plugin-client-redirects', { redirects: [{ from: '/about-the-author', to: '/about-developer/' }] }],
+  ],
 
   markdown: {
     hooks: {
@@ -168,7 +173,7 @@ const config: Config = {
             { label: 'All apps', to: '/apps/' },
           ],
         },
-        { to: '/about-the-author/', label: 'Author', position: 'right' },
+        { to: '/about-developer/', label: 'About the developer', position: 'right' },
         { href: 'https://github.com/aoneahsan/all-in-one-shopify-docs', label: 'GitHub', position: 'right' },
       ],
     },
@@ -209,6 +214,7 @@ const config: Config = {
         {
           title: 'Built by Ahsan Mahmood',
           items: [
+            { label: 'About the developer', to: '/about-developer/' },
             { label: 'aoneahsan.com', href: 'https://aoneahsan.com' },
             { label: 'The Growthify project page', href: 'https://aoneahsan.com/projects/com.aoneahsan.growthify' },
             { label: 'LinkedIn', href: 'https://linkedin.com/in/aoneahsan' },
@@ -217,7 +223,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Ahsan Mahmood. Built with Docusaurus. Growthify is a proprietary product.`,
+      copyright: `© ${new Date().getFullYear()} Growthify · Growthify — developed with love by the Zaions team.`,
     },
     prism: {
       theme: prismThemes.github,

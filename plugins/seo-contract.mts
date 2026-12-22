@@ -123,7 +123,16 @@ export function buildProblems(siteDir: string): string[] {
   if (tablePrices?.join(',') !== PLANS.map((plan) => String(plan.priceUsd)).join(',')) {
     problems.push(`publisher.ts plans differ from docs/admin/billing-plans.md (${tablePrices?.join(',')})`);
   }
-  const pages = htmlFiles(buildDir).filter((file) => !PAGE_EXCEPTIONS.has(file));
+  /* A moved page leaves a client redirect behind (`@docusaurus/plugin-client-redirects`): not a page of its own, so
+     it is never in the sitemap, but it must lead to one that was built. */
+  const redirectTo = (file: string): string | undefined =>
+    /<meta http-equiv="refresh" content="0; url=([^"]+)">/.exec(readFileSync(path.join(buildDir, file), 'utf8'))?.[1];
+  const all = htmlFiles(buildDir).filter((file) => !PAGE_EXCEPTIONS.has(file));
+  const pages = all.filter((file) => !redirectTo(file));
+  for (const file of all.filter((f) => redirectTo(f))) {
+    const target = redirectTo(file) ?? '';
+    if (!target.startsWith('/') || !existsSync(path.join(buildDir, target, 'index.html'))) problems.push(`${file}: redirects to ${target}, which is not a built page`);
+  }
   for (const file of pages) {
     if (!file.endsWith('index.html')) problems.push(`${file}: a page outside <route>/index.html is a 404 for its slashed address`);
     problems.push(...pageProblems(readFileSync(path.join(buildDir, file), 'utf8'), file, isOwn));

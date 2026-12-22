@@ -120,7 +120,7 @@ const sidebars: SidebarsConfig = {
         'legal/terms',
       ],
     },
-    'about-the-author',
+    'about-developer',
   ],
 };
 

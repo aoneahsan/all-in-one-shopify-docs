@@ -72,7 +72,7 @@ This `llms.txt` follows the [llmstxt.org](https://llmstxt.org) spec — a struct
 
 ## Author
 
-- [About the author](https://growthify-docs.aoneahsan.com/about-the-author/): Ahsan Mahmood — full-stack engineer (https://aoneahsan.com).
+- [About the developer](https://growthify-docs.aoneahsan.com/about-developer/): why Ahsan Mahmood (https://aoneahsan.com) built Growthify, the dated journey and how it is made.
 
 ## White-label & licensing
 

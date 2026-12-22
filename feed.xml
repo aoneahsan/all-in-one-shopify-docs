@@ -15,6 +15,13 @@
       <description>Ahsan Mahmood built Growthify so a Shopify store runs on one app, not a dozen. His reason, what shipped on which date, and how the app and these docs are made.</description>
     </item>
     <item>
+      <title>Moving to Growthify from another app</title>
+      <link>https://growthify-docs.aoneahsan.com/compare/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>What moving to Growthify from 13 other Shopify apps would involve, with each app's listed prices and features on its own page, checked December 20, 2026.</description>
+    </item>
+    <item>
       <title>Growthify plans: Free, Pro, Growth, Scale</title>
       <link>https://growthify-docs.aoneahsan.com/admin/billing-plans/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/admin/billing-plans/</guid>
@@ -211,13 +218,6 @@
       <description>Growthify ships 72 Liquid app blocks for Shopify themes: five body embeds, one head embed and 66 section blocks, each grouped by where it renders.</description>
     </item>
     <item>
-      <title>Moving to Growthify from another app</title>
-      <link>https://growthify-docs.aoneahsan.com/compare/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>What moving to Growthify from 14 other Shopify apps would involve, with each app's listed prices and features on its own page, checked November 7, 2026.</description>
-    </item>
-    <item>
       <title>Frequently Bought Together to Growthify</title>
       <link>https://growthify-docs.aoneahsan.com/compare/frequently-bought-together/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/frequently-bought-together/</guid>
@@ -302,13 +302,6 @@
       <description>What moving from Vitals to Growthify would involve today: Vitals' plan prices, and its listed features set beside Growthify's, checked December 20, 2026.</description>
     </item>
     <item>
-      <title>Moving from Wooview All in one to Growthify</title>
-      <link>https://growthify-docs.aoneahsan.com/compare/wooview/</link>
-      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/wooview/</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>What moving from Wooview All in one to Growthify would involve today: its plan prices, and its listed features set beside Growthify's, checked November 7, 2026.</description>
-    </item>
-    <item>
       <title>Yotpo Product Reviews to Growthify</title>
       <link>https://growthify-docs.aoneahsan.com/compare/yotpo-reviews/</link>
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/compare/yotpo-reviews/</guid>
@@ -356,6 +349,13 @@
       <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/developers/changelog/</guid>
       <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
       <description>What changed for code, assistants and webhooks connected to Growthify, newest first, from the access keys, MCP, webhooks and two-step sign-in on 2026-11-21.</description>
+    </item>
+    <item>
+      <title>Two-step sign-in for the web dashboard</title>
+      <link>https://growthify-docs.aoneahsan.com/developers/two-step-sign-in/</link>
+      <guid isPermaLink="true">https://growthify-docs.aoneahsan.com/developers/two-step-sign-in/</guid>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Add six digits from an authenticator app after Google sign-in, keep ten recovery codes, remember a browser for 7 days, and what support checks if you lose both.</description>
     </item>
   </channel>
 </rss>

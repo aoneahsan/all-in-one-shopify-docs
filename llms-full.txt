@@ -1611,7 +1611,7 @@ You're reading it
 
 Source: https://growthify-docs.aoneahsan.com/compare/
 
-Last checked November 7, 2026. That is the oldest date on these guides: thirteen were read again on December 20, 2026, and Wooview's listing was not available that day. One guide for each app below: what it costs, what its listing says it does, and what you'd have to set up again.
+Last checked December 20, 2026. Every app below was read again that day. One guide for each: what it costs, what its listing says it does, and what you'd have to set up again. Wooview All in one had a guide here until December 22, 2026; Shopify no longer offers it, so there is nothing left to move from.
 
 ## Read this first
 
@@ -1626,8 +1626,6 @@ Last checked November 7, 2026. That is the oldest date on these guides: thirteen
 - Vitals : A paid all-in-one app that puts reviews, bundles, upsells, popups, wishlists and 40-plus other tools under one subscription priced by monthly orders.
 
 - Growave : A retention app that combines loyalty points, referrals, reviews and wishlists, with paid plans priced by monthly orders.
-
-- Wooview All in one : A smaller one-stop app covering product reviews, wishlists, signup popups, sales popups and email marketing, priced by monthly orders.
 
 - Judge.me : A product reviews app with an unlimited free plan and one $15 paid plan that adds coupons, referrals and integrations.
 
@@ -1654,7 +1652,7 @@ Last checked November 7, 2026. That is the oldest date on these guides: thirteen
 Plan prices and feature rows side by side are on the comparison pages .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2288,61 +2286,6 @@ Free plan | Yes | No | Source |
 Installable from the Shopify App Store today | No | Yes | Source |
 
 With Growthify's plans beside Vitals: Vitals and Growthify .
-
-Edit this page
-Last updated on Dec 20, 2026
-
----
-
-# Moving from Wooview All in one to Growthify
-
-Source: https://growthify-docs.aoneahsan.com/compare/wooview/
-
-Last checked November 7, 2026. Wooview All in one is a smaller one-stop app covering product reviews, wishlists, signup popups, sales popups and email marketing, priced by monthly orders. Wooview's listing was our source.
-
-On December 20, 2026 that listing read "This app is not currently available on the Shopify App Store", and we found no prices on Wooview's own site. The plans and rows below are the ones we read on November 7, 2026; ask Wooview whether they still stand.
-
-If reviews, a wishlist and two kinds of popup are all your store needs, Wooview's $19 plan for up to 500 orders a month was sized for that when we read it. In Growthify those same four jobs are a quarter of the list; bundles, upsells, loyalty, consent, reports and a page builder come in the same subscription.
-
-Growthify isn't installable yet, because it isn't on the Shopify App Store. The waitlist is how you hear when it is.
-
-## Four jobs, four places
-
-Wooview's four jobs map onto three Growthify modules and one screen:
-
-On Wooview | In Growthify |
-Product reviews | Reviews |
-Wishlist | Wishlist |
-Signup and sales popups | Popups |
-Email marketing | Admin features: marketing and growth |
-
-The email row is the one that changes how you work. Campaigns in Growthify need your own email provider's key, and Wooview's listing doesn't ask for one. So set up a provider before anything else.
-
-Growthify doesn't send order or shipping confirmations; Shopify keeps sending its own. It has no standalone discount code manager either: codes come only from popup submissions and review incentives. When you're ready, Installation covers the rest, for when installing becomes possible.
-
-## Wooview's plans
-
-As Wooview All in one's listing showed them. Growthify's own plans are on the plans page .
-
-Plan | Price | Terms | Source |
-Basic | $0 a month | Up to 100 orders/month, with wooview branding | Source |
-Advanced | $19 a month | Up to 500 orders/month; or $193.80/year; 7-day free trial | Source |
-Pro | $49 a month | Up to 1,500 orders/month; or $499.80/year; 7-day free trial | Source |
-Unlimited | $99 a month | Unlimited orders/month; or $1,009.80/year; 7-day free trial | Source |
-
-## The rows Wooview's listing covers
-
-Bundles, cart and post-purchase upsells, loyalty, referrals, abandoned-cart emails, discount codes, order confirmation emails, a cookie banner, a page builder and reports weren't mentioned on Wooview's listing when we read it, so they're not in this table. They may still exist in the app.
-
-Feature | Growthify | Wooview All in one | Source |
-Popups and signup forms | Yes | Yes | Source |
-Product reviews | Yes | Yes | Source |
-Wishlist | Yes | Yes | Source |
-Email campaigns to your subscribers | Yes | Yes | Source |
-Free plan | Yes | Yes | Source |
-Installable from the Shopify App Store today | No | No | Source |
-
-Plans side by side: Wooview All in one and Growthify .
 
 Edit this page
 Last updated on Dec 20, 2026

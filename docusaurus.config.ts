@@ -60,7 +60,11 @@ const config: Config = {
     docsFeed,
     localPaths,
     // The author page moved to the one URL every Zaions product uses; the old address keeps working.
-    ['@docusaurus/plugin-client-redirects', { redirects: [{ from: '/about-the-author', to: '/about-developer/' }] }],
+    ['@docusaurus/plugin-client-redirects', { redirects: [
+      { from: '/about-the-author', to: '/about-developer/' },
+      // Shopify stopped offering Wooview on 2026-12-20; its guide is retired (docs/compare/index.md says so).
+      { from: '/compare/wooview', to: '/compare/' },
+    ] }],
   ],
 
   markdown: {

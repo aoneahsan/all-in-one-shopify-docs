@@ -3,15 +3,15 @@ id: index
 title: "Moving to Growthify from another app"
 sidebar_label: All apps
 slug: /compare
-description: "What moving to Growthify from 14 other Shopify apps would involve, with each app's listed prices and features on its own page, checked November 7, 2026."
+description: "What moving to Growthify from 13 other Shopify apps would involve, with each app's listed prices and features on its own page, checked December 20, 2026."
 keywords: [growthify alternatives, moving shopify apps, shopify app comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 ---
 
 # Moving to Growthify from another Shopify app
 
-**Last checked November 7, 2026.** That is the oldest date on these guides: thirteen were read again on December 20, 2026, and Wooview's listing was not available that day. One guide for each app below: what it costs, what its listing says it does, and what you'd have to set up again.
+**Last checked December 20, 2026.** Every app below was read again that day. One guide for each: what it costs, what its listing says it does, and what you'd have to set up again. Wooview All in one had a guide here until December 22, 2026; Shopify no longer offers it, so there is nothing left to move from.
 
 ## Read this first
 
@@ -23,7 +23,6 @@ last_update:
 
 - [Vitals](/compare/vitals): A paid all-in-one app that puts reviews, bundles, upsells, popups, wishlists and 40-plus other tools under one subscription priced by monthly orders.
 - [Growave](/compare/growave): A retention app that combines loyalty points, referrals, reviews and wishlists, with paid plans priced by monthly orders.
-- [Wooview All in one](/compare/wooview): A smaller one-stop app covering product reviews, wishlists, signup popups, sales popups and email marketing, priced by monthly orders.
 - [Judge.me](/compare/judgeme): A product reviews app with an unlimited free plan and one $15 paid plan that adds coupons, referrals and integrations.
 - [Loox](/compare/loox): A photo and video reviews app with a free plan up to 500 orders, AI sorting and summaries on paid plans, and discounts offered in exchange for photo reviews.
 - [Yotpo Product Reviews](/compare/yotpo-reviews): The reviews product from Yotpo, free up to 50 orders a month, with paid plans whose price changes with order volume.

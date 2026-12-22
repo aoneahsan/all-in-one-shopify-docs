@@ -90,7 +90,6 @@ const sidebars: SidebarsConfig = {
       items: [
         'compare/vitals',
         'compare/growave',
-        'compare/wooview',
         'compare/judgeme',
         'compare/loox',
         'compare/yotpo-reviews',

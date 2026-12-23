@@ -6,6 +6,9 @@ import { OWNER_KEYWORDS, publisherGraph, SITE_URL } from './src/data/publisher';
 import docsFeed from './plugins/docs-feed';
 import externalLinks from './plugins/external-links';
 import localPaths from './plugins/local-paths';
+import noGlobalHighlighter from './plugins/no-global-highlighter';
+import reactApart from './plugins/react-apart';
+import {lightCode} from './plugins/light-code';
 
 // ---------------------------------------------------------------------------
 // Growthify — Documentation site config
@@ -56,7 +59,10 @@ const config: Config = {
   // otherwise.
   trailingSlash: true,
 
+  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts'],
   plugins: [
+    reactApart,
+    noGlobalHighlighter,
     docsFeed,
     localPaths,
     // The author page moved to the one URL every Zaions product uses; the old address keeps working.
@@ -230,7 +236,7 @@ const config: Config = {
       copyright: `© ${new Date().getFullYear()} Growthify · Growthify — developed with love by the Zaions team.`,
     },
     prism: {
-      theme: prismThemes.github,
+      theme: lightCode,
       darkTheme: prismThemes.dracula,
       additionalLanguages: ['bash', 'json', 'typescript', 'sql', 'diff'],
     },

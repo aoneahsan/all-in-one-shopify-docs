@@ -38,3 +38,15 @@
 .guides span { color: var(--ifm-color-emphasis-700); }
 .faq h3 { font-size: 1.05rem; margin-bottom: .35rem; }
 .updated { color: var(--ifm-color-emphasis-700); font-size: .9rem; }
+
+/* "documentation" is one long word: at the full size a phone cut it in two. */
+@media screen and (max-width: 480px) {
+  .heroBanner :global(.hero__title) {
+    font-size: clamp(1.6rem, 9.2vw, 2.4rem);
+  }
+}
+
+/* The second button has no fill of its own, so its words take the banner's white. */
+.heroBanner :global(.button.button--secondary.button--outline:not(.button--active):not(:hover)) {
+  color: #fff;
+}

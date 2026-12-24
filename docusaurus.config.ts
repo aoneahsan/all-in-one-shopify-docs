@@ -17,6 +17,14 @@ import {lightCode} from './plugins/light-code';
 // App repo (private): https://github.com/aoneahsan/all-in-one-shopify
 // ---------------------------------------------------------------------------
 
+// Page counting. The ID comes from a git-ignored `.env` (see `.env.example`); without one nothing is counted.
+try {
+  process.loadEnvFile('.env');
+} catch {
+  // no .env: the site builds without page counting
+}
+const gaMeasurementId = process.env.GA_MEASUREMENT_ID?.trim() ?? '';
+
 const config: Config = {
   title: 'Growthify Docs',
   tagline: 'One embedded Shopify app: popups, reviews, bundles, cart upsells, consent, analytics & more.',
@@ -59,7 +67,7 @@ const config: Config = {
   // otherwise.
   trailingSlash: true,
 
-  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts'],
+  clientModules: ['./src/clientModules/pageCount.ts', './src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts'],
   plugins: [
     reactApart,
     noGlobalHighlighter,
@@ -78,6 +86,8 @@ const config: Config = {
       onBrokenMarkdownLinks: 'warn',
     },
   },
+
+  customFields: { pageCount: { id: gaMeasurementId } },
 
   presets: [
     [

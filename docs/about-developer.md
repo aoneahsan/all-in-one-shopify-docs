@@ -16,7 +16,7 @@ Ahsan Mahmood (aoneahsan) is the founder and developer of [Zaions](https://zaion
 
 ## Why one app {#why-one-app}
 
-He set out what Growthify is for on 7 November 2026. It is the Shopify side of [Empora](https://empora.aoneahsan.com), his plugin that does the same for WooCommerce stores: not ten, twenty or fifty apps priced one by one, but a single app that takes care of discounts, coupons, email confirmations and the rest. He also asked that everything it already offers be gone through and made better.
+He set out what Growthify is for on 7 November 2026. It is the Shopify side of [Empora](https://emporacommerce.com), his plugin that does the same for WooCommerce stores: not ten, twenty or fifty apps priced one by one, but a single app that takes care of discounts, coupons, email confirmations and the rest. He also asked that everything it already offers be gone through and made better.
 
 ### Where that stands {#where-that-stands}
 

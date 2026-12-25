@@ -57,8 +57,8 @@
       "id": "native-update",
       "name": "Native Update",
       "category": "saas-package",
-      "url": "https://nativeupdate.aoneahsan.com",
-      "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
+      "url": "https://nativeupdate.com",
+      "docsUrl": "https://docs.nativeupdate.com",
       "line": "Over-the-air updates for Capacitor apps, so a fix reaches phones without waiting on a store review.",
       "facts": [
         "Ship Capacitor app updates without the store wait.",
@@ -198,8 +198,8 @@
       "id": "empora",
       "name": "Empora",
       "category": "wordpress-plugin-saas",
-      "url": "https://empora.aoneahsan.com",
-      "docsUrl": "https://empora-docs.aoneahsan.com",
+      "url": "https://emporacommerce.com",
+      "docsUrl": "https://docs.emporacommerce.com",
       "line": "Store modules for WooCommerce in one WordPress plugin, switched on one at a time. The closest sibling to Growthify.",
       "facts": [
         "Empora puts WooCommerce store modules in one WordPress plugin.",
